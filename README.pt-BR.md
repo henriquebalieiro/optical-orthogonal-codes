@@ -5,7 +5,7 @@
 Este repositório traz duas coisas, em listas simples que qualquer pessoa pode conferir:
 
 - códigos ópticos ortogonais (n, 4, 2) com o maior número possível de palavras, para os comprimentos **47, 53, 65, 76, 92 e 95**;
-- sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, para as ordens 4p com **p = 7, 11, 19, 23, 31, 43, 47, 59, 67 e 71**.
+- sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, **para todas as ordens possíveis de 10 a 2020**: 336 ordens, entre elas 154 e 188. Cada um também dá um código (n, 4, 2) ótimo.
 
 Um código óptico ortogonal deixa vários aparelhos usarem a mesma fibra óptica ao mesmo tempo. Um ciclo tem `n` posições no tempo, e cada aparelho recebe o seu próprio desenho de 4 pulsos de luz. Dois desenhos quaisquer, e um desenho e uma cópia deslocada dele mesmo, coincidem em no máximo 2 posições, e por isso o receptor consegue separar um do outro. Códigos dessa família também são usados para distinguir sensores em fibra ([2015](https://doi.org/10.1117/12.2194995), [2016](https://doi.org/10.7149/opa.49.1.17)).
 
@@ -34,41 +34,65 @@ Sistemas cíclicos de quádruplas de Steiner com 76 e 92 pontos já eram conheci
 
 ## Os sistemas de quádruplas de Steiner
 
-Um sistema de quádruplas de Steiner de ordem n é uma coleção de blocos de quatro pontos em que cada três dos n pontos estão em exatamente um bloco. Ele é cíclico quando x → x + 1 o preserva, e R-cíclico quando x → −x também o preserva.
+Um sistema de quádruplas de Steiner de ordem n é uma coleção de blocos de quatro pontos em que cada três dos n pontos estão em exatamente um bloco. Ele é cíclico quando x → x + 1 o preserva, e R-cíclico quando x → −x também o preserva. Um sistema R-cíclico só pode existir quando n ≡ 2, 4, 10 ou 20 (mod 24) ([Chang, Fan, Feng, Holt e Östergård, 2017](https://doi.org/10.1002/jcd.21530)).
 
-Para n = 4p, cada código abaixo, junto com a órbita curta de {0, p, 2p, 3p}, é um sistema de Steiner R-cíclico de ordem 4p sem meias órbitas.
+**O [`search/mirror_sqs.c`](search/mirror_sqs.c) constrói um para cada uma dessas ordens de 10 a 2020, sem pular nenhuma.** A maior leva poucos segundos. O [`mirror_orders.csv`](mirror_orders.csv) lista as 336 ordens com o número de palavras. Os blocos-base de órbita completa sempre formam um código (n, 4, 2) ótimo; quando 4 divide n, o sistema também tem a órbita curta de {0, n/4, n/2, 3n/4}.
 
-| p | ordem 4p | palavras | achado em | arquivo |
-|---|---|---|---|---|
-| 7 | 28 | 29 | 2026-12-27 | [`codes/ooc_28.txt`](codes/ooc_28.txt) |
-| 11 | 44 | 75 | 2026-12-27 | [`codes/ooc_44.txt`](codes/ooc_44.txt) |
-| 19 | 76 | 231 | 2026-12-27 | [`codes/ooc_76.txt`](codes/ooc_76.txt) |
-| 23 | 92 | 341 | 2026-12-27 | [`codes/ooc_92.txt`](codes/ooc_92.txt) |
-| 31 | 124 | 625 | 2026-12-27 | [`codes/ooc_124.txt`](codes/ooc_124.txt) |
-| 43 | 172 | 1211 | 2026-12-27 | [`codes/ooc_172.txt`](codes/ooc_172.txt) |
-| 47 | 188 | 1449 | 2026-12-27 | [`codes/ooc_188.txt`](codes/ooc_188.txt) |
-| 59 | 236 | 2291 | 2026-12-27 | [`codes/ooc_236.txt`](codes/ooc_236.txt) |
-| 67 | 268 | 2959 | 2026-12-27 | [`codes/ooc_268.txt`](codes/ooc_268.txt) |
-| 71 | 284 | 3325 | 2026-12-27 | [`codes/ooc_284.txt`](codes/ooc_284.txt) |
+Estas ordens estão aqui por inteiro:
 
-H. Liu e T. Feng ([arXiv:2610.25951](https://arxiv.org/abs/2610.25951), outubro de 2026, Seção 7) escrevem que seria interessante determinar as ordens dos sistemas R-cíclicos, principalmente as ordens 4p para primos p ≡ 7 ou 11 (mod 12). A tabela só tem primos desse tipo.
+| ordem n | palavras | achado em | arquivo |
+|---|---|---|---|
+| 28 | 29 | 2026-12-27 | [`codes/ooc_28.txt`](codes/ooc_28.txt) |
+| 44 | 75 | 2026-12-27 | [`codes/ooc_44.txt`](codes/ooc_44.txt) |
+| 76 | 231 | 2026-12-27 | [`codes/ooc_76.txt`](codes/ooc_76.txt) |
+| 92 | 341 | 2026-12-27 | [`codes/ooc_92.txt`](codes/ooc_92.txt) |
+| 124 | 625 | 2026-12-27 | [`codes/ooc_124.txt`](codes/ooc_124.txt) |
+| 154 | 969 | 2026-12-27 | [`codes/ooc_154.txt`](codes/ooc_154.txt) |
+| 172 | 1211 | 2026-12-27 | [`codes/ooc_172.txt`](codes/ooc_172.txt) |
+| 188 | 1449 | 2026-12-27 | [`codes/ooc_188.txt`](codes/ooc_188.txt) |
+| 236 | 2291 | 2026-12-27 | [`codes/ooc_236.txt`](codes/ooc_236.txt) |
+| 268 | 2959 | 2026-12-27 | [`codes/ooc_268.txt`](codes/ooc_268.txt) |
+| 284 | 3325 | 2026-12-27 | [`codes/ooc_284.txt`](codes/ooc_284.txt) |
 
-O Teorema 4.6 de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264) lista as 13 ordens até 200 em que a existência de um sistema cíclico ainda estava em aberto: 94, 104, 118, 134, 136, 142, 152, 154, 158, 166, 182, 184 e 188. A ordem 104 apareceu depois, em trabalho de [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård e S. Wang](https://zenodo.org/records/16902245). A ordem 188, a última dessa lista, está aqui.
+### O que já era conhecido sobre os sistemas
+
+- H. Liu e T. Feng ([arXiv:2610.25951](https://arxiv.org/abs/2610.25951), outubro de 2026) provam para quais ordens existe um sistema cíclico em que cada bloco é um deslocamento da própria imagem no espelho: além de n ≡ 2, 4, 10 ou 20 (mod 24), todo fator primo ímpar de n precisa ser ≡ 1 ou 5 (mod 12). Isso cobre 188 das 336 ordens. Na Seção 7 eles escrevem que seria interessante determinar todas as ordens dos sistemas R-cíclicos, principalmente as ordens 4p para primos p ≡ 7 ou 11 (mod 12).
+- As outras 148 ordens têm um fator primo ≡ 7 ou 11 (mod 12). Nelas, alguns blocos precisam vir em pares {B, −B}, e de 1 a 5 pares bastaram.
+- O Teorema 4.6 de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264) lista as 13 ordens até 200 em que a existência de um sistema cíclico ainda estava em aberto. A situação dessa lista, por uma busca na literatura em 27 de dezembro de 2026, é esta:
+
+| ordem | sistema cíclico |
+|---|---|
+| 104 | [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård e S. Wang (2025)](https://zenodo.org/records/16902245) |
+| **154** | **aqui, 27 de dezembro de 2026** |
+| **188** | **aqui, 27 de dezembro de 2026** |
+| 94, 118, 134, 136, 142, 152, 158, 166, 182, 184 | nenhuma fonte encontrada |
+
+Se você conhece uma fonte anterior, ou resolver uma dessas ordens, abra uma issue e ela será citada aqui.
 
 ## Como conferir
 
 ```
 python check.py codes/*.txt
-python check_sqs.py codes/ooc_76.txt codes/ooc_188.txt
+python check_sqs.py codes/ooc_154.txt codes/ooc_188.txt
 ```
 
 O `check.py` mede as coincidências entre as palavras. O `check_sqs.py` monta todos os blocos, olha cada conjunto de três pontos e compara o sistema com a imagem dele no espelho. Os dois só precisam do Python 3.
+
+Para construir qualquer outra ordem e conferir:
+
+```
+cc -O2 -o mirror_sqs search/mirror_sqs.c
+./mirror_sqs 308 ooc_308.txt
+python check_sqs.py ooc_308.txt
+```
 
 ## Como foram achados
 
 O `search/ooc.c` é uma busca local que cobre as órbitas de trios com órbitas de quádruplas, com um grupo opcional de multiplicadores. O `search/exact.py` escreve o mesmo quebra-cabeça para um resolvedor exato (OR-Tools CP-SAT). Os dois programas de conferência foram escritos à parte.
 
-Para n = 4p, o grupo imposto tem os p − 1 multiplicadores m em que m ≡ 1 (mod 4) exatamente quando m é um quadrado módulo p. Por exemplo, `python exact.py 188 900 4 11` dá a ordem 188.
+O `search/mirror_sqs.c` usa o grafo de Köhler. Os blocos {0, d, −d, n/2} são obrigatórios. Cada trio que falta, a menos de deslocamento e espelho, é um vértice, e cada bloco {x, x+a, x+b, x+a+b} é uma aresta; assim, quase todo o sistema é um emparelhamento máximo. Os vértices que sobram ficam em componentes com número ímpar de vértices, e pares {B, −B} ligam essas componentes.
+
+Os sistemas de ordem 4p com p = 7, 11, 19, 23, 31, 43, 47, 59, 67 e 71 foram achados primeiro, com os p − 1 multiplicadores m em que m ≡ 1 (mod 4) exatamente quando m é um quadrado módulo p. Por exemplo, `python exact.py 188 900 4 11` dá a ordem 188.
 
 ## Autoria
 
