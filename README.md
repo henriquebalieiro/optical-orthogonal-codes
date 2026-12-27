@@ -97,7 +97,8 @@ The folder [`lean/`](lean) proves with Lean 4, without any extra library:
 
 - the bound: for every `n`, no (n, 4, 2) code has more words than the bound allows;
 - that the codes of lengths 47, 53, 65, 76, 92 and 95 are codes and reach the bound;
-- that the systems of orders 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 and 284 are cyclic Steiner quadruple systems equal to their mirror image, and that each one gives a code that reaches the bound.
+- that the systems of orders 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 and 284 are cyclic Steiner quadruple systems equal to their mirror image, and that each one gives a code that reaches the bound;
+- that the systems of orders 94, 118, 134, 136, 142, 158, 166 and 182, in the folder [systems](systems), are cyclic Steiner quadruple systems.
 
 ## How they were found
 

@@ -97,7 +97,8 @@ A pasta [`lean/`](lean) prova com o Lean 4, sem nenhuma biblioteca extra:
 
 - o limite: para todo `n`, nenhum código (n, 4, 2) tem mais palavras do que o limite permite;
 - que os códigos de comprimento 47, 53, 65, 76, 92 e 95 são códigos de verdade e chegam ao limite;
-- que os sistemas de ordem 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 e 284 são sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, e que cada um dá um código que chega ao limite.
+- que os sistemas de ordem 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 e 284 são sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, e que cada um dá um código que chega ao limite;
+- que os sistemas de ordem 94, 118, 134, 136, 142, 158, 166 e 182, na pasta [systems](systems), são sistemas cíclicos de quádruplas de Steiner.
 
 ## Como foram achados
 
