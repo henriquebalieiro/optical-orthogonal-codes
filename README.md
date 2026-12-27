@@ -7,7 +7,8 @@
 This repository gives two things, as plain lists that anyone can check:
 
 - (n, 4, 2) optical orthogonal codes with the largest possible number of codewords, for the lengths **47, 53, 65, 76, 92 and 95**;
-- cyclic Steiner quadruple systems equal to their mirror image, **for every possible order from 10 to 2020**: 336 orders, among them 154 and 188. Each one also gives an optimal (n, 4, 2) code.
+- cyclic Steiner quadruple systems equal to their mirror image, **for every possible order from 10 to 2020**: 336 orders, among them 154 and 188. Each one also gives an optimal (n, 4, 2) code;
+- cyclic Steiner quadruple systems of orders **94, 118, 134, 142, 158 and 166**, where no system can be equal to its mirror image. They are in the folder [systems](systems), one block per line; the other blocks come from adding 1, 2, …, v − 1 (mod v).
 
 An optical orthogonal code lets several devices share one optical fibre at the same time. A cycle has `n` time slots, and each device gets its own pattern of 4 light pulses. Any two patterns, and any pattern and a shifted copy of itself, overlap in at most 2 slots, so a receiver can tell them apart. Codes of this family are also used to tell fibre sensors apart ([2015](https://doi.org/10.1117/12.2194995), [2016](https://doi.org/10.7149/opa.49.1.17)).
 
@@ -67,7 +68,8 @@ These orders are given in full:
 | 104 | from the data of [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård and S. Wang (2025)](https://zenodo.org/records/16902245), with a cyclic system of order 52 on the even points and its shift on the odd points |
 | **154** | **here, 27 December 2026** |
 | **188** | **here, 27 December 2026** |
-| 94, 118, 134, 136, 142, 152, 158, 166, 182, 184 | no source found |
+| **94, 118, 134, 142, 158, 166** | **here, 27 December 2026** |
+| 136, 152, 182, 184 | no source found |
 
 If you know of an earlier source, or settle one of these orders, please open an issue and it will be cited here.
 
@@ -76,9 +78,10 @@ If you know of an earlier source, or settle one of these orders, please open an 
 ```
 python check.py codes/*.txt
 python check_sqs.py codes/ooc_154.txt codes/ooc_188.txt
+python check_cyclic.py systems/*.txt
 ```
 
-`check.py` measures the overlaps between codewords. `check_sqs.py` builds every block, looks at every set of three points, and compares the system with its mirror image. Both need nothing beyond Python 3.
+`check.py` measures the overlaps between codewords. `check_sqs.py` builds every block, looks at every set of three points, and compares the system with its mirror image. `check_cyclic.py` does the same count for the files in `systems`, without the mirror image. All three need nothing beyond Python 3.
 
 To build any other order and check it:
 
