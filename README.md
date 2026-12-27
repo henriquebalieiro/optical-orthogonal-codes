@@ -62,7 +62,7 @@ These orders are given in full:
 
 | order | cyclic system |
 |---|---|
-| 104 | [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård and S. Wang (2025)](https://zenodo.org/records/16902245) |
+| 104 | from the data of [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård and S. Wang (2025)](https://zenodo.org/records/16902245), with a cyclic system of order 52 on the even points and its shift on the odd points |
 | **154** | **here, 27 December 2026** |
 | **188** | **here, 27 December 2026** |
 | 94, 118, 134, 136, 142, 152, 158, 166, 182, 184 | no source found |

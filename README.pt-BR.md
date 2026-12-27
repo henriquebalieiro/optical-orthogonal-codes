@@ -62,7 +62,7 @@ Estas ordens estão aqui por inteiro:
 
 | ordem | sistema cíclico |
 |---|---|
-| 104 | [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård e S. Wang (2025)](https://zenodo.org/records/16902245) |
+| 104 | pelos dados de [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård e S. Wang (2025)](https://zenodo.org/records/16902245), com um sistema cíclico de ordem 52 nos pontos pares e o deslocamento dele nos ímpares |
 | **154** | **aqui, 27 de dezembro de 2026** |
 | **188** | **aqui, 27 de dezembro de 2026** |
 | 94, 118, 134, 136, 142, 152, 158, 166, 182, 184 | nenhuma fonte encontrada |
