@@ -2,6 +2,8 @@
 
 [Read in English](README.md)
 
+**Veja funcionando:** https://henriquebalieiro.github.io/optical-orthogonal-codes/
+
 Este repositório traz duas coisas, em listas simples que qualquer pessoa pode conferir:
 
 - códigos ópticos ortogonais (n, 4, 2) com o maior número possível de palavras, para os comprimentos **47, 53, 65, 76, 92 e 95**;
