@@ -88,6 +88,14 @@ cc -O2 -o mirror_sqs search/mirror_sqs.c
 python check_sqs.py ooc_308.txt
 ```
 
+## Provado em Lean
+
+A pasta [`lean/`](lean) prova com o Lean 4, sem nenhuma biblioteca extra:
+
+- o limite: para todo `n`, nenhum código (n, 4, 2) tem mais palavras do que o limite permite;
+- que os códigos de comprimento 47, 53, 65, 76, 92 e 95 são códigos de verdade e chegam ao limite;
+- que os sistemas de ordem 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 e 284 são sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, e que cada um dá um código que chega ao limite.
+
 ## Como foram achados
 
 O `search/ooc.c` é uma busca local que cobre as órbitas de trios com órbitas de quádruplas, com um grupo opcional de multiplicadores. O `search/exact.py` escreve o mesmo quebra-cabeça para um resolvedor exato (OR-Tools CP-SAT). Os dois programas de conferência foram escritos à parte.
@@ -96,10 +104,15 @@ O `search/mirror_sqs.c` usa o grafo de Köhler. Os blocos {0, d, −d, n/2} são
 
 Os sistemas de ordem 4p com p = 7, 11, 19, 23, 31, 43, 47, 59, 67 e 71 foram achados primeiro, com os p − 1 multiplicadores m em que m ≡ 1 (mod 4) exatamente quando m é um quadrado módulo p. Por exemplo, `python exact.py 188 900 4 11` dá a ordem 188.
 
+## Como citar
+
+> Henrique Balieiro. *Optimal optical orthogonal codes and cyclic Steiner quadruple systems.* 2026.
+> https://github.com/henriquebalieiro/optical-orthogonal-codes
+
 ## Autoria
 
 **Autoria:** Henrique Balieiro, que iniciou e conduziu o projeto.
 
-**Uso de IA:** desenvolvido com o Claude (Anthropic), sob a direção de quem assina.
+**Uso de IA:** desenvolvido com o Claude (Anthropic) e a Antigravity (Google), sob a direção de quem assina.
 
 Licença: MIT.

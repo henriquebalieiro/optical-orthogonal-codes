@@ -88,6 +88,14 @@ cc -O2 -o mirror_sqs search/mirror_sqs.c
 python check_sqs.py ooc_308.txt
 ```
 
+## Proved in Lean
+
+The folder [`lean/`](lean) proves with Lean 4, without any extra library:
+
+- the bound: for every `n`, no (n, 4, 2) code has more words than the bound allows;
+- that the codes of lengths 47, 53, 65, 76, 92 and 95 are codes and reach the bound;
+- that the systems of orders 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 and 284 are cyclic Steiner quadruple systems equal to their mirror image, and that each one gives a code that reaches the bound.
+
 ## How they were found
 
 `search/ooc.c` is a local search that covers the orbits of triples with orbits of quadruples, with an optional group of multipliers. `search/exact.py` writes the same puzzle for an exact solver (OR-Tools CP-SAT). The two checking programs were written separately.
@@ -96,10 +104,15 @@ python check_sqs.py ooc_308.txt
 
 The systems of order 4p with p = 7, 11, 19, 23, 31, 43, 47, 59, 67 and 71 were found first, with the p − 1 multipliers m such that m ≡ 1 (mod 4) exactly when m is a square modulo p. For example, `python exact.py 188 900 4 11` gives order 188.
 
+## How to cite
+
+> Henrique Balieiro. *Optimal optical orthogonal codes and cyclic Steiner quadruple systems.* 2026.
+> https://github.com/henriquebalieiro/optical-orthogonal-codes
+
 ## Authorship
 
 **Author:** Henrique Balieiro, who started and directed the project.
 
-**Use of AI:** developed with Claude (Anthropic), under the author's direction.
+**Use of AI:** developed with Claude (Anthropic) and Antigravity (Google), under the author's direction.
 
 Licence: MIT.

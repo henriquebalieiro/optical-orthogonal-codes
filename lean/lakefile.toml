@@ -1,0 +1,5 @@
+name = "OpticalOrthogonalCodes"
+defaultTargets = ["Ooc"]
+
+[[lean_lib]]
+name = "Ooc"
