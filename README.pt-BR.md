@@ -98,6 +98,6 @@ Os sistemas de ordem 4p com p = 7, 11, 19, 23, 31, 43, 47, 59, 67 e 71 foram ach
 
 **Autoria:** Henrique Balieiro, que iniciou e conduziu o projeto.
 
-**Uso de IA,** sob a direção de quem assina: o Claude (Anthropic) escreveu os programas, rodou as buscas, achou os códigos e os sistemas e escreveu este texto.
+**Uso de IA:** desenvolvido com o Claude (Anthropic), sob a direção de quem assina.
 
 Licença: MIT.
