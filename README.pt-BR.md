@@ -8,7 +8,7 @@ Este repositório traz duas coisas, em listas simples que qualquer pessoa pode c
 
 - códigos ópticos ortogonais (n, 4, 2) com o maior número possível de palavras, para os comprimentos **47, 53, 65, 76, 92 e 95**;
 - sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, **para todas as ordens possíveis de 10 a 2020**: 336 ordens, entre elas 154 e 188. Cada um também dá um código (n, 4, 2) ótimo;
-- sistemas cíclicos de quádruplas de Steiner de ordens **94, 118, 134, 142, 158, 166 e 182**, em que nenhum sistema pode ser igual à própria imagem no espelho. Estão na pasta [systems](systems), um bloco por linha; os outros blocos saem somando 1, 2, …, v − 1 (mod v).
+- sistemas cíclicos de quádruplas de Steiner de ordens **94, 118, 134, 136, 142, 158, 166 e 182**, em que nenhum sistema pode ser igual à própria imagem no espelho. Estão na pasta [systems](systems), um bloco por linha; os outros blocos saem somando 1, 2, …, v − 1 (mod v).
 
 Um código óptico ortogonal deixa vários aparelhos usarem a mesma fibra óptica ao mesmo tempo. Um ciclo tem `n` posições no tempo, e cada aparelho recebe o seu próprio desenho de 4 pulsos de luz. Dois desenhos quaisquer, e um desenho e uma cópia deslocada dele mesmo, coincidem em no máximo 2 posições, e por isso o receptor consegue separar um do outro. Códigos dessa família também são usados para distinguir sensores em fibra ([2015](https://doi.org/10.1117/12.2194995), [2016](https://doi.org/10.7149/opa.49.1.17)).
 
@@ -68,8 +68,8 @@ Estas ordens estão aqui por inteiro:
 | 104 | pelos dados de [T. Dobson, T. Feng, D. F. Holt, P. R. J. Östergård e S. Wang (2025)](https://zenodo.org/records/16902245), com um sistema cíclico de ordem 52 nos pontos pares e o deslocamento dele nos ímpares |
 | **154** | **aqui, 27 de dezembro de 2026** |
 | **188** | **aqui, 27 de dezembro de 2026** |
-| **94, 118, 134, 142, 158, 166, 182** | **aqui, 27 de dezembro de 2026** |
-| 136, 152, 184 | nenhuma fonte encontrada |
+| **94, 118, 134, 136, 142, 158, 166, 182** | **aqui, 27 de dezembro de 2026** |
+| 152, 184 | nenhuma fonte encontrada |
 
 Se você conhece uma fonte anterior, ou resolver uma dessas ordens, abra uma issue e ela será citada aqui.
 
