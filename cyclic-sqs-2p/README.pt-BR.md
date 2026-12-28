@@ -4,9 +4,11 @@
 
 **Resultados (28 de dezembro de 2026).**
 
-- **Todos os primos p ≡ 11 (mod 12) até 1 000 000 (19 655 primos):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
+<!-- q11:resumo -->
+- **Todos os primos p ≡ 11 (mod 12) até 3 000 000 (54 271 primos):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
   - Para 11 ≤ p ≤ 20 000, os sistemas já eram conhecidos (p = 11) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
-  - Para todos os 19 646 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 1 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 19 652 linhas de p = 47 a 1 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt).
+  - Para todos os 54 263 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 3 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 54 269 linhas de p = 47 a 3 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000) e [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000).
+<!-- /q11:resumo -->
 - **Todos os primos p ≡ 7 (mod 12) até 20 000:** existe SQS(2p) e SQS(4p) cíclico para todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 20 000 ([`results.txt`](results.txt): 1131 sistemas montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c), junto com as ordens já conhecidas 22, 38 e 62 para p = 11, 19, 31 de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264), Teorema 4.6).
 - **Ordem 4p:** em todos os casos, o SQS(4p) cíclico sai do SQS(2p) cíclico pela construção do dobro de C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), pois 2p ≡ 2 ou 10 (mod 12).
 
@@ -27,9 +29,9 @@ No [`csq2p.c`](csq2p.c), um remendo de 25 blocos em [−6, 6] cobre 7 vértices 
 
 As duas conferências recusam um sistema com um único ponto trocado (`csq2p 43 83 1 0 - 1`). Os sistemas de ordem até 600 estão em [`systems/`](systems/) e passam também no [`check_cyclic.py`](../check_cyclic.py).
 
-## Método do grafo quociente e Lema da Flor Levantada (p ≡ 11 mod 12 até 1 000 000)
+## Método do grafo quociente e Lema da Flor Levantada (p ≡ 11 mod 12)
 
-O emparelhamento direto trabalha em K<sub>p</sub>, que tem O(p²) vértices. Para certificar primos até 1 000 000 em tempo O(p) por primo, reduzimos K<sub>p</sub> − R ao grafo quociente afim G<sub>p</sub> = K<sub>p</sub> / M<sub>p</sub>.
+O emparelhamento direto trabalha em K<sub>p</sub>, que tem O(p²) vértices. Para certificar primos grandes em tempo O(p) por primo, reduzimos K<sub>p</sub> − R ao grafo quociente afim G<sub>p</sub> = K<sub>p</sub> / M<sub>p</sub>.
 
 ### Remendo decomponível de 3 vértices R<sub>3</sub>
 
@@ -61,12 +63,14 @@ Escreva r* = h<sub>0</sub> · B(w) com h<sub>0</sub> ∈ M<sub>p</sub>. Para cad
 
 Como g tem ordem N em M<sub>p</sub>, os inícios h<sub>0</sub> g<sup>2j+1</sup> (0 ≤ j ≤ (N − 3)/2) são dois a dois distintos, e as pontas {h<sub>0</sub> g<sup>2j+1</sup>, h<sub>0</sub> g<sup>2j+2</sup>} particionam M<sub>p</sub> \ {h<sub>0</sub>}, ou seja, fibra(w) \ {r*}. Como C é simples em G<sub>p</sub>, os vértices internos v<sub>1</sub>, …, v<sub>2k</sub> são dois a dois distintos e distintos de w, logo os (N − 1)/2 caminhos levantados são dois a dois vértice-disjuntos. A diferença simétrica de M<sub>0</sub> com a união desses (N − 1)/2 caminhos aumentantes é um emparelhamento perfeito de K<sub>p</sub> − R. ∎
 
-### Estatística de pontes até 1 000 000
+<!-- q11:pontes -->
+### Estatística de pontes
 
-Entre todos os 19 652 primos p ≡ 11 (mod 12) em [47, 1 000 000]:
+Entre todos os 54 269 primos p ≡ 11 (mod 12) em [47, 3 000 000]:
 
-- Todo primo com 167 ≤ p ≤ 1 000 000 (19 646 de 19 646) satisfaz (Q1) e (Q2) usando apenas R<sub>3</sub>.
-- Para todo primo 71 < p ≤ 1 000 000, o grafo quociente G<sub>p</sub> tem **0 pontes** quando p ≡ ±2 (mod 5) (9 820 primos) e **exatamente 1 ponte** quando p ≡ ±1 (mod 5) (9 831 primos, correspondendo ao vértice da razão áurea ρ² + ρ − 1 = 0 com laço). A única exceção na faixa é p = 71 (V = 11, 2 pontes).
+- Todo primo com 167 ≤ p ≤ 3 000 000 (54 263 de 54 263) satisfaz (Q1) e (Q2) usando apenas R<sub>3</sub>.
+- Para todo primo da faixa exceto p = 71, o grafo quociente G<sub>p</sub> tem **0 pontes** quando p ≡ ±2 (mod 5) (27 130 primos) e **exatamente 1 ponte** quando p ≡ ±1 (mod 5) (27 138 primos, correspondendo ao vértice da razão áurea ρ² + ρ − 1 = 0 com laço). Para p = 71: V = 11, 2 pontes.
+<!-- /q11:pontes -->
 
 ## Como reproduzir e conferir
 
@@ -78,15 +82,23 @@ gcc -O2 -o csq2p csq2p.c
 ./csq2p 10001 20000 1 0         # monta e confere, sem gravar
 ```
 
-Método do grafo quociente (p ≡ 11 mod 12 até 1 000 000):
+<!-- q11:comandos -->
+Método do grafo quociente (p ≡ 11 mod 12):
 
 ```
 gcc -O3 -o quotient_p11 quotient_p11.c
-./quotient_p11 47 1000000 1 0 --bridges --cert certs 500 --cert-stride 2500 > results_p11_1M.txt
+for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 47 1000000 8 $r --bridges --cert certs 500 --cert-stride 2500 > part_$r.txt & done; wait
+sort -n part_*.txt > results_p11_1M.txt; rm part_*.txt
 python verify_quotient.py --range 47 1000000 results_p11_1M.txt certs
+for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 1000001 3000000 8 $r --bridges --cert certs 0 --cert-stride 6000 > part_$r.txt & done; wait
+sort -n part_*.txt > results_p11_1M_3M.txt; rm part_*.txt
+python verify_quotient.py --range 1000001 3000000 results_p11_1M_3M.txt certs
 ```
 
-O `verify_quotient.py` faz um crivo independente de primos, reconferindo que cada voltagem de ciclo tem ordem exata (p − 1)/2 em M<sub>p</sub>, levanta cada certificado com p ≤ 500 para o SQS(2p) inteiro (conferido pelas órbitas de trios e pelo STS derivado em 0, com teste negativo em bloco alterado), e verifica independentemente as arestas de K<sub>p</sub> e o ciclo para certificados amostrados até 1 000 000.
+Cada faixa roda em 8 processos. A busca do ciclo ímpar usa um gerador pseudoaleatório de semente fixa, cujo estado passa de um primo para o seguinte dentro de cada processo; por isso as duas colunas do ciclo dependem de como a faixa é dividida: com outra divisão, alguns primos recebem outro ciclo, igualmente válido. Os arquivos publicados começam com um cabeçalho de 3 linhas, que o `verify_quotient.py` ignora.
+<!-- /q11:comandos -->
+
+O `verify_quotient.py` faz um crivo independente de primos, reconferindo que cada voltagem de ciclo tem ordem exata (p − 1)/2 em M<sub>p</sub>, levanta cada certificado com p ≤ 500 para o SQS(2p) inteiro (conferido pelas órbitas de trios e pelo STS derivado em 0, com teste negativo em bloco alterado), e verifica independentemente as arestas de K<sub>p</sub> e o ciclo para certificados amostrados em cada faixa.
 
 ## O que ainda falta
 
