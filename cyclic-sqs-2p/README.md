@@ -9,7 +9,10 @@
   - For 11 ≤ p ≤ 20 000, the systems are known (p = 11) or built and checked directly by [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
   - For all 87 127 primes p ≡ 11 (mod 12) with 167 ≤ p ≤ 5 000 000, [`quotient_p11.c`](quotient_p11.c) certifies conditions (Q1) and (Q2) on the quotient graph G<sub>p</sub> for the 3-vertex decomposable patch R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), with zero failures. By the Lifted Flower Lemma below, each certificate gives an explicit perfect matching of K<sub>p</sub> − R<sub>3</sub>, and hence a cyclic SQS(2p) and a cyclic SQS(4p). All 87 133 lines from p = 47 to 5 000 000 are in [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000) and [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000).
 <!-- /q11:resumo -->
-- **All primes p ≡ 7 (mod 12) up to 20 000:** there is a cyclic SQS(2p) and a cyclic SQS(4p) for every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 20 000 ([`results.txt`](results.txt): 1131 systems built and checked directly by [`csq2p.c`](csq2p.c), together with the already known orders 22, 38 and 62 for p = 11, 19, 31 from [Feng and Chang (2011)](https://doi.org/10.1002/jcd.20264), Theorem 4.6).
+- **All primes p ≡ 7 (mod 12) up to 1 000 000 (19 666 primes, 19 ≤ p ≤ 1 000 000):** there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
+  - For 19 ≤ p ≤ 211, the systems are already known (p = 19, 31 from [Feng and Chang (2011)](https://doi.org/10.1002/jcd.20264), Theorem 4.6) or built and checked directly by [`csq2p.c`](csq2p.c) (43 ≤ p ≤ 211, recorded in [`results.txt`](results.txt) up to 20 000).
+  - For all 19 654 primes p ≡ 7 (mod 12) with 223 ≤ p ≤ 1 000 000, [`quotient_p7.c`](quotient_p7.c) certifies conditions (Q1<sub>7</sub>), (Q2<sub>7a</sub>) and (Q2<sub>7b</sub>) on the reduced quotient graph G*<sub>p</sub> (19 653 with R<sub>3</sub> and 1 with R<sub>5</sub> at p = 1327, zero failures). All 19 666 lines from p = 19 to 1 000 000 are in [`results_p7_1M.txt`](results_p7_1M.txt).
+  - Together with p ≡ 11 (mod 12) above, cyclic SQS(2p) and SQS(4p) are now certified for **every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 1 000 000** (39 320 primes).
 - **Order 4p:** in all cases, a cyclic SQS(4p) follows from a cyclic SQS(2p) by the doubling construction of C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), since 2p ≡ 2 or 10 (mod 12).
 
 For primes p ≡ 1 (mod 4), [H. Liu and T. Feng (2026)](https://arxiv.org/abs/2610.25951) prove that a cyclic SQS(2p) exists for every p. In Section 7 they note that the existence of cyclic SQS(2p) and SQS(4p) is not settled for all primes p ≡ 7 or 11 (mod 12). These are the primes p ≡ 3 (mod 4) treated here.
@@ -72,6 +75,20 @@ Over all 87 133 primes p ≡ 11 (mod 12) in [47, 5 000 000]:
 - For every prime in this range except p = 71, the quotient graph G<sub>p</sub> has **0 bridges** when p ≡ ±2 (mod 5) (43 569 primes) and **exactly 1 bridge** when p ≡ ±1 (mod 5) (43 563 primes, corresponding to the golden-ratio vertex ρ² + ρ − 1 = 0 with a loop). For p = 71: V = 11, 2 bridges.
 <!-- /q11:pontes -->
 
+## Quotient-graph method for p ≡ 7 (mod 12)
+
+When p ≡ 7 (mod 12), N = |M<sub>p</sub>| = (p − 1)/2 is odd and divisible by 3, and there is a unique affine orbit T(ζ) (with ζ² − ζ + 1 = 0 in F<sub>p</sub>) whose fibre V(ζ) in K<sub>p</sub> has size N/3 (stabilizer W of order 3 in M<sub>p</sub>). Removing V(ζ) yields the quotient multigraph G*<sub>p</sub> = (K<sub>p</sub> \ V(ζ)) / M<sub>p</sub> with V = (p − 7)/6 vertices (even), where z = T(−ζ) has degree 2 and its edges to V(ζ) form a 3-to-1 covering from V(−ζ) to V(ζ).
+
+For a decomposable patch R = {r*} ∪ e<sub>1</sub> ∪ … ∪ e<sub>t</sub> projecting to X ⊆ V(G*<sub>p</sub>) \ {z} (r* in the fibre of w):
+
+- **(Q1<sub>7</sub>)** G*<sub>p</sub> − X − {z} has a perfect matching F<sub>0</sub>;
+- **(Q2<sub>7a</sub>)** G*<sub>p</sub> − (X \ {w}) − {z} has a simple odd F<sub>0</sub>-alternating cycle C<sub>1</sub> through w whose net voltage g<sub>1</sub> generates M<sub>p</sub>;
+- **(Q2<sub>7b</sub>)** G*<sub>p</sub> − X − V(C<sub>1</sub>) (vertex-disjoint from C<sub>1</sub>) has a simple odd F<sub>0</sub>-alternating cycle C<sub>2</sub> through z whose net voltage g<sub>2</sub> satisfies g<sub>2</sub><sup>N/3</sup> ≢ ±1 (mod p), i.e. W ≤ H := ⟨g<sub>2</sub>⟩.
+
+Lifting C<sub>1</sub> leaves only r* uncovered in fibre(w). In each coset cH of H (of order 3d, d odd), leaving the d consecutive shifts {c g<sub>2</sub><sup>0</sup>, …, c g<sub>2</sub><sup>d−1</sup>} uncovered gives a transversal R<sub>c</sub> of W in cH, while the remaining 2d shifts are matched in d disjoint pairs by lifted augmenting paths of C<sub>2</sub>. The union R = ⋃ R<sub>c</sub> covers every vertex of V(ζ) exactly once, yielding a perfect matching of K<sub>p</sub> − R.
+
+Across all 19 666 primes p ≡ 7 (mod 12) in [19, 1 000 000], every prime p ≥ 223 passes with zero failures (19 653 R<sub>3</sub>, 1 R<sub>5</sub> at p = 1327). In G*<sub>p</sub> itself, p ≡ ±2 (mod 5) has **0 bridges** (9 803/9 803) and p ≡ ±1 (mod 5) has **exactly 1 bridge** (9 862/9 863; single exception p = 31, V = 4, 2 bridges).
+
 ## How to reproduce and verify
 
 Direct method (p ≡ 3 mod 4):
@@ -103,9 +120,20 @@ Each range runs in 8 processes. The odd-cycle search uses a pseudo-random genera
 
 `verify_quotient.py` runs an independent prime sieve, re-checks that every reported cycle voltage has exact order (p − 1)/2 in M<sub>p</sub>, lifts every certificate with p ≤ 500 into a full SQS(2p) checked by both triple orbits and derived STS at 0 (with a negative test on a corrupted block), and independently verifies every K<sub>p</sub>-edge and cycle condition for sampled certificates in each range.
 
+Quotient-graph method (p ≡ 7 mod 12):
+
+```
+gcc -O3 -o quotient_p7 quotient_p7.c
+for r in 0 1 2 3 4 5; do ./quotient_p7 19 1000000 6 $r --pontes --cert certs7 500 --cert-stride 2500 > part7_$r.txt & done; wait
+sort -n part7_*.txt > results_p7_1M.txt; rm part7_*.txt
+python verify_quotient7.py --range 19 1000000 results_p7_1M.txt certs7
+```
+
+`verify_quotient7.py` performs an independent prime sieve, re-checks the orders of g<sub>1</sub> and g<sub>2</sub>, lifts every certificate with p ≤ 500 into a full SQS(2p) including the exact V(ζ) ↔ V(−ζ) matching (checked by both triple orbits and derived STS at 0, with negative tests), and independently verifies sampled certificates with p > 500 directly in K<sub>p</sub>.
+
 ## What is still open
 
-An analytic proof of (Q1) and (Q2) for all sufficiently large primes p ≡ 11 (mod 12), together with the corresponding treatment of p ≡ 7 (mod 12) (where the orbit of ζ with ζ² − ζ + 1 = 0 has fibre size N/3), would settle cyclic SQS(2p) and SQS(4p) for all primes.
+An analytic proof of the quotient-graph conditions for all sufficiently large primes p ≡ 11 and p ≡ 7 (mod 12) would settle cyclic SQS(2p) and SQS(4p) for all primes.
 
 ## Authorship
 
