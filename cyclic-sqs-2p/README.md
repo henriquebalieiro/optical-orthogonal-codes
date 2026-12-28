@@ -9,10 +9,10 @@
   - For 11 ≤ p ≤ 20 000, the systems are known (p = 11) or built and checked directly by [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
   - For all 119 205 primes p ≡ 11 (mod 12) with 167 ≤ p ≤ 7 000 000, [`quotient_p11.c`](quotient_p11.c) certifies conditions (Q1) and (Q2) on the quotient graph G<sub>p</sub> for the 3-vertex decomposable patch R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), with zero failures. By the Lifted Flower Lemma below, each certificate gives an explicit perfect matching of K<sub>p</sub> − R<sub>3</sub>, and hence a cyclic SQS(2p) and a cyclic SQS(4p). All 119 211 lines from p = 47 to 7 000 000 are in [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000), [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000) and [`results_p11_5M_7M.txt`](results_p11_5M_7M.txt) (5 000 000 < p ≤ 7 000 000).
 <!-- /q11:resumo -->
-- **All primes p ≡ 7 (mod 12) up to 3 000 000 (54 259 primes, 19 ≤ p ≤ 3 000 000):** there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
+- **All primes p ≡ 7 (mod 12) up to 5 000 000 (87 182 primes, 19 ≤ p ≤ 5 000 000):** there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
   - For 19 ≤ p ≤ 211, the systems are already known (p = 19, 31 from [Feng and Chang (2011)](https://doi.org/10.1002/jcd.20264), Theorem 4.6) or built and checked directly by [`csq2p.c`](csq2p.c) (43 ≤ p ≤ 211, recorded in [`results.txt`](results.txt) up to 20 000).
-  - For all 54 247 primes p ≡ 7 (mod 12) with 223 ≤ p ≤ 3 000 000, [`quotient_p7.c`](quotient_p7.c) certifies conditions (Q1<sub>7</sub>), (Q2<sub>7a</sub>) and (Q2<sub>7b</sub>) on the reduced quotient graph G*<sub>p</sub> (54 246 with R<sub>3</sub> and 1 with R<sub>5</sub> at p = 1327, zero failures). All 54 259 lines from p = 19 to 3 000 000 are in [`results_p7_1M.txt`](results_p7_1M.txt) (19 ≤ p ≤ 1 000 000) and [`results_p7_1M_3M.txt`](results_p7_1M_3M.txt) (1 000 000 < p ≤ 3 000 000).
-  - Together with p ≡ 11 (mod 12) above, cyclic SQS(2p) and SQS(4p) are now certified for **every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 3 000 000** (108 530 primes).
+  - For all 87 170 primes p ≡ 7 (mod 12) with 223 ≤ p ≤ 5 000 000, [`quotient_p7.c`](quotient_p7.c) certifies conditions (Q1<sub>7</sub>), (Q2<sub>7a</sub>) and (Q2<sub>7b</sub>) on the reduced quotient graph G*<sub>p</sub> (87 169 with R<sub>3</sub> and 1 with R<sub>5</sub> at p = 1327, zero failures). All 87 182 lines from p = 19 to 5 000 000 are in [`results_p7_1M.txt`](results_p7_1M.txt) (19 ≤ p ≤ 1 000 000), [`results_p7_1M_3M.txt`](results_p7_1M_3M.txt) (1 000 000 < p ≤ 3 000 000) and [`results_p7_3M_5M.txt`](results_p7_3M_5M.txt) (3 000 000 < p ≤ 5 000 000).
+  - Together with p ≡ 11 (mod 12) above, cyclic SQS(2p) and SQS(4p) are now certified for **every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 5 000 000** (174 317 primes).
 - **Order 4p:** in all cases, a cyclic SQS(4p) follows from a cyclic SQS(2p) by the doubling construction of C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), since 2p ≡ 2 or 10 (mod 12).
 
 For primes p ≡ 1 (mod 4), [H. Liu and T. Feng (2026)](https://arxiv.org/abs/2610.25951) prove that a cyclic SQS(2p) exists for every p. In Section 7 they note that the existence of cyclic SQS(2p) and SQS(4p) is not settled for all primes p ≡ 7 or 11 (mod 12). These are the primes p ≡ 3 (mod 4) treated here.
@@ -87,7 +87,7 @@ For a decomposable patch R = {r*} ∪ e<sub>1</sub> ∪ … ∪ e<sub>t</sub> pr
 
 Lifting C<sub>1</sub> leaves only r* uncovered in fibre(w). In each coset cH of H (of order 3d, d odd), leaving the d consecutive shifts {c g<sub>2</sub><sup>0</sup>, …, c g<sub>2</sub><sup>d−1</sup>} uncovered gives a transversal R<sub>c</sub> of W in cH, while the remaining 2d shifts are matched in d disjoint pairs by lifted augmenting paths of C<sub>2</sub>. The union R = ⋃ R<sub>c</sub> covers every vertex of V(ζ) exactly once, yielding a perfect matching of K<sub>p</sub> − R.
 
-Across all 54 259 primes p ≡ 7 (mod 12) in [19, 3 000 000], every prime p ≥ 223 passes with zero failures (54 246 R<sub>3</sub>, 1 R<sub>5</sub> at p = 1327). In G*<sub>p</sub> itself, p ≡ ±2 (mod 5) has **0 bridges** (27 137/27 137) and p ≡ ±1 (mod 5) has **exactly 1 bridge** (27 121/27 122; single exception p = 31, V = 4, 2 bridges).
+Across all 87 182 primes p ≡ 7 (mod 12) in [19, 5 000 000], every prime p ≥ 223 passes with zero failures (87 169 R<sub>3</sub>, 1 R<sub>5</sub> at p = 1327). In G*<sub>p</sub> itself, p ≡ ±2 (mod 5) has **0 bridges** (43 614/43 614) and p ≡ ±1 (mod 5) has **exactly 1 bridge** (43 567/43 568; single exception p = 31, V = 4, 2 bridges).
 
 ## How to reproduce and verify
 
@@ -130,6 +130,12 @@ gcc -O3 -o quotient_p7 quotient_p7.c
 for r in 0 1 2 3 4 5; do ./quotient_p7 19 1000000 6 $r --pontes --cert certs7 500 --cert-stride 2500 > part7_$r.txt & done; wait
 sort -n part7_*.txt > results_p7_1M.txt; rm part7_*.txt
 python verify_quotient7.py --range 19 1000000 results_p7_1M.txt certs7
+for r in 0 1 2 3 4 5; do ./quotient_p7 1000001 3000000 6 $r --pontes --cert certs7 0 --cert-stride 6000 > part7_$r.txt & done; wait
+sort -n part7_*.txt > results_p7_1M_3M.txt; rm part7_*.txt
+python verify_quotient7.py --range 1000001 3000000 results_p7_1M_3M.txt certs7
+for r in 0 1 2 3 4 5; do ./quotient_p7 3000001 5000000 6 $r --pontes --cert certs7 0 --cert-stride 10000 > part7_$r.txt & done; wait
+sort -n part7_*.txt > results_p7_3M_5M.txt; rm part7_*.txt
+python verify_quotient7.py --range 3000001 5000000 results_p7_3M_5M.txt certs7
 ```
 
 `verify_quotient7.py` performs an independent prime sieve, re-checks the orders of g<sub>1</sub> and g<sub>2</sub>, lifts every certificate with p ≤ 500 into a full SQS(2p) including the exact V(ζ) ↔ V(−ζ) matching (checked by both triple orbits and derived STS at 0, with negative tests), and independently verifies sampled certificates with p > 500 directly in K<sub>p</sub>.

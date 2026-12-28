@@ -9,10 +9,10 @@
   - Para 11 ≤ p ≤ 20 000, os sistemas já eram conhecidos (p = 11) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
   - Para todos os 119 205 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 7 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 119 211 linhas de p = 47 a 7 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000), [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000) e [`results_p11_5M_7M.txt`](results_p11_5M_7M.txt) (5 000 000 < p ≤ 7 000 000).
 <!-- /q11:resumo -->
-- **Todos os primos p ≡ 7 (mod 12) até 3 000 000 (54 259 primos, 19 ≤ p ≤ 3 000 000):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
+- **Todos os primos p ≡ 7 (mod 12) até 5 000 000 (87 182 primos, 19 ≤ p ≤ 5 000 000):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
   - Para 19 ≤ p ≤ 211, os sistemas já eram conhecidos (p = 19, 31 de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264), Teorema 4.6) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (43 ≤ p ≤ 211, registrados em [`results.txt`](results.txt) até 20 000).
-  - Para todos os 54 247 primos p ≡ 7 (mod 12) com 223 ≤ p ≤ 3 000 000, o programa [`quotient_p7.c`](quotient_p7.c) certifica as condições (Q1<sub>7</sub>), (Q2<sub>7a</sub>) e (Q2<sub>7b</sub>) no grafo quociente reduzido G*<sub>p</sub> (54 246 com R<sub>3</sub> e 1 com R<sub>5</sub> em p = 1327, sem nenhuma falha). Todas as 54 259 linhas de p = 19 a 3 000 000 estão em [`results_p7_1M.txt`](results_p7_1M.txt) (19 ≤ p ≤ 1 000 000) e [`results_p7_1M_3M.txt`](results_p7_1M_3M.txt) (1 000 000 < p ≤ 3 000 000).
-  - Juntando com p ≡ 11 (mod 12) acima, SQS(2p) e SQS(4p) cíclicos estão agora certificados para **todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 3 000 000** (108 530 primos).
+  - Para todos os 87 170 primos p ≡ 7 (mod 12) com 223 ≤ p ≤ 5 000 000, o programa [`quotient_p7.c`](quotient_p7.c) certifica as condições (Q1<sub>7</sub>), (Q2<sub>7a</sub>) e (Q2<sub>7b</sub>) no grafo quociente reduzido G*<sub>p</sub> (87 169 com R<sub>3</sub> e 1 com R<sub>5</sub> em p = 1327, sem nenhuma falha). Todas as 87 182 linhas de p = 19 a 5 000 000 estão em [`results_p7_1M.txt`](results_p7_1M.txt) (19 ≤ p ≤ 1 000 000), [`results_p7_1M_3M.txt`](results_p7_1M_3M.txt) (1 000 000 < p ≤ 3 000 000) e [`results_p7_3M_5M.txt`](results_p7_3M_5M.txt) (3 000 000 < p ≤ 5 000 000).
+  - Juntando com p ≡ 11 (mod 12) acima, SQS(2p) e SQS(4p) cíclicos estão agora certificados para **todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 5 000 000** (174 317 primos).
 - **Ordem 4p:** em todos os casos, o SQS(4p) cíclico sai do SQS(2p) cíclico pela construção do dobro de C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), pois 2p ≡ 2 ou 10 (mod 12).
 
 Para os primos p ≡ 1 (mod 4), [H. Liu e T. Feng (2026)](https://arxiv.org/abs/2610.25951) provam que existe SQS(2p) cíclico para todo p. Na Seção 7 eles observam que a existência de SQS(2p) e SQS(4p) cíclicos não está resolvida para todos os primos p ≡ 7 ou 11 (mod 12). São exatamente os primos p ≡ 3 (mod 4) tratados aqui.
@@ -87,7 +87,7 @@ Para um remendo decomponível R = {r*} ∪ e<sub>1</sub> ∪ … ∪ e<sub>t</su
 
 Levantar C<sub>1</sub> deixa apenas r* descoberto na fibra(w). Em cada coclasse cH de H (de ordem 3d, d ímpar), deixar os d deslocamentos consecutivos {c g<sub>2</sub><sup>0</sup>, …, c g<sub>2</sub><sup>d−1</sup>} descobertos dá um transversal R<sub>c</sub> de W em cH, enquanto os 2d deslocamentos restantes são casados em d pares disjuntos pelos caminhos aumentantes levantados de C<sub>2</sub>. A união R = ⋃ R<sub>c</sub> cobre cada vértice de V(ζ) exatamente uma vez, produzindo um emparelhamento perfeito de K<sub>p</sub> − R.
 
-Entre todos os 54 259 primos p ≡ 7 (mod 12) em [19, 3 000 000], todo primo p ≥ 223 passa sem nenhuma falha (54 246 R<sub>3</sub>, 1 R<sub>5</sub> em p = 1327). Em G*<sub>p</sub>, p ≡ ±2 (mod 5) tem **0 pontes** (27 137/27 137) e p ≡ ±1 (mod 5) tem **exatamente 1 ponte** (27 121/27 122; exceção única p = 31, V = 4, 2 pontes).
+Entre todos os 87 182 primos p ≡ 7 (mod 12) em [19, 5 000 000], todo primo p ≥ 223 passa sem nenhuma falha (87 169 R<sub>3</sub>, 1 R<sub>5</sub> em p = 1327). Em G*<sub>p</sub>, p ≡ ±2 (mod 5) tem **0 pontes** (43 614/43 614) e p ≡ ±1 (mod 5) tem **exatamente 1 ponte** (43 567/43 568; exceção única p = 31, V = 4, 2 pontes).
 
 ## Como reproduzir e conferir
 
@@ -130,6 +130,12 @@ gcc -O3 -o quotient_p7 quotient_p7.c
 for r in 0 1 2 3 4 5; do ./quotient_p7 19 1000000 6 $r --pontes --cert certs7 500 --cert-stride 2500 > part7_$r.txt & done; wait
 sort -n part7_*.txt > results_p7_1M.txt; rm part7_*.txt
 python verify_quotient7.py --range 19 1000000 results_p7_1M.txt certs7
+for r in 0 1 2 3 4 5; do ./quotient_p7 1000001 3000000 6 $r --pontes --cert certs7 0 --cert-stride 6000 > part7_$r.txt & done; wait
+sort -n part7_*.txt > results_p7_1M_3M.txt; rm part7_*.txt
+python verify_quotient7.py --range 1000001 3000000 results_p7_1M_3M.txt certs7
+for r in 0 1 2 3 4 5; do ./quotient_p7 3000001 5000000 6 $r --pontes --cert certs7 0 --cert-stride 10000 > part7_$r.txt & done; wait
+sort -n part7_*.txt > results_p7_3M_5M.txt; rm part7_*.txt
+python verify_quotient7.py --range 3000001 5000000 results_p7_3M_5M.txt certs7
 ```
 
 O `verify_quotient7.py` faz um crivo independente de primos, reconfere as ordens de g<sub>1</sub> e g<sub>2</sub>, levanta cada certificado com p ≤ 500 para o SQS(2p) inteiro incluindo o emparelhamento exato V(ζ) ↔ V(−ζ) (conferido pelas órbitas de trios e pelo STS derivado em 0, com teste negativo), e verifica independentemente os certificados amostrados com p > 500 diretamente em K<sub>p</sub>.
