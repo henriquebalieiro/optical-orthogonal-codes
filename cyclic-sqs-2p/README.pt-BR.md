@@ -5,9 +5,9 @@
 **Resultados (28 de dezembro de 2026).**
 
 <!-- q11:resumo -->
-- **Todos os primos p ≡ 11 (mod 12) até 7 000 000 (119 213 primos):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
+- **Todos os primos p ≡ 11 (mod 12) até 10 000 000 (166 214 primos):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
   - Para 11 ≤ p ≤ 20 000, os sistemas já eram conhecidos (p = 11) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
-  - Para todos os 119 205 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 7 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 119 211 linhas de p = 47 a 7 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000), [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000) e [`results_p11_5M_7M.txt`](results_p11_5M_7M.txt) (5 000 000 < p ≤ 7 000 000).
+  - Para todos os 166 206 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 10 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 166 212 linhas de p = 47 a 10 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000), [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000), [`results_p11_5M_7M.txt`](results_p11_5M_7M.txt) (5 000 000 < p ≤ 7 000 000) e [`results_p11_7M_10M.txt`](results_p11_7M_10M.txt) (7 000 000 < p ≤ 10 000 000).
 <!-- /q11:resumo -->
 - **Todos os primos p ≡ 7 (mod 12) até 5 000 000 (87 182 primos, 19 ≤ p ≤ 5 000 000):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
   - Para 19 ≤ p ≤ 211, os sistemas já eram conhecidos (p = 19, 31 de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264), Teorema 4.6) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (43 ≤ p ≤ 211, registrados em [`results.txt`](results.txt) até 20 000).
@@ -69,10 +69,10 @@ Como g tem ordem N em M<sub>p</sub>, os inícios h<sub>0</sub> g<sup>2j+1</sup> 
 <!-- q11:pontes -->
 ### Estatística de pontes
 
-Entre todos os 119 211 primos p ≡ 11 (mod 12) em [47, 7 000 000]:
+Entre todos os 166 212 primos p ≡ 11 (mod 12) em [47, 10 000 000]:
 
-- Todo primo com 167 ≤ p ≤ 7 000 000 (119 205 de 119 205) satisfaz (Q1) e (Q2) usando apenas R<sub>3</sub>.
-- Para todo primo da faixa exceto p = 71, o grafo quociente G<sub>p</sub> tem **0 pontes** quando p ≡ ±2 (mod 5) (59 597 primos) e **exatamente 1 ponte** quando p ≡ ±1 (mod 5) (59 613 primos, correspondendo ao vértice da razão áurea ρ² + ρ − 1 = 0 com laço). Para p = 71: V = 11, 2 pontes.
+- Todo primo com 167 ≤ p ≤ 10 000 000 (166 206 de 166 206) satisfaz (Q1) e (Q2) usando apenas R<sub>3</sub>.
+- Para todo primo da faixa exceto p = 71, o grafo quociente G<sub>p</sub> tem **0 pontes** quando p ≡ ±2 (mod 5) (83 133 primos) e **exatamente 1 ponte** quando p ≡ ±1 (mod 5) (83 078 primos, correspondendo ao vértice da razão áurea ρ² + ρ − 1 = 0 com laço). Para p = 71: V = 11, 2 pontes.
 <!-- /q11:pontes -->
 
 ## Método do grafo quociente para p ≡ 7 (mod 12)
@@ -116,6 +116,9 @@ python verify_quotient.py --range 3000001 5000000 results_p11_3M_5M.txt certs
 for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 5000001 7000000 8 $r --bridges --cert certs 0 --cert-stride 10000 > part_$r.txt & done; wait
 sort -n part_*.txt > results_p11_5M_7M.txt; rm part_*.txt
 python verify_quotient.py --range 5000001 7000000 results_p11_5M_7M.txt certs
+for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 7000001 10000000 8 $r --bridges --cert certs 0 --cert-stride 15000 > part_$r.txt & done; wait
+sort -n part_*.txt > results_p11_7M_10M.txt; rm part_*.txt
+python verify_quotient.py --range 7000001 10000000 results_p11_7M_10M.txt certs
 ```
 
 Cada faixa roda em 8 processos. A busca do ciclo ímpar usa um gerador pseudoaleatório de semente fixa, cujo estado passa de um primo para o seguinte dentro de cada processo; por isso as duas colunas do ciclo dependem de como a faixa é dividida: com outra divisão, alguns primos recebem outro ciclo, igualmente válido. Os arquivos publicados começam com um cabeçalho de 3 linhas, que o `verify_quotient.py` ignora.
