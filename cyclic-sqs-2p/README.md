@@ -2,9 +2,9 @@
 
 [Português](README.pt-BR.md) · [Main page of the repository](../README.md)
 
-**Result (28 December 2026).** For every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 10 000 there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
+**Result (28 December 2026).** For every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 20 000 there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
 
-- For 23 ≤ p ≤ 10 000, p ≠ 31, the program [`csq2p.c`](csq2p.c) builds a cyclic SQS(2p) and checks it in two independent ways. [`results.txt`](results.txt) has one line for each prime p ≡ 3 (mod 4) from 19 to 10 000: 614 systems.
+- For 23 ≤ p ≤ 20 000, p ≠ 31, the program [`csq2p.c`](csq2p.c) builds a cyclic SQS(2p) and checks it in two independent ways. [`results.txt`](results.txt) has one line for each prime p ≡ 3 (mod 4) from 19 to 20 000: 1131 systems.
 - The orders 22, 38 and 62 (p = 11, 19, 31) were already known: they are not among the open orders of [Feng and Chang (2011)](https://doi.org/10.1002/jcd.20264), Theorem 4.6.
 - The order 4p follows from the order 2p by the doubling construction of C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), which applies because 2p ≡ 2 or 10 (mod 12).
 
@@ -39,7 +39,7 @@ Each output line gives p, 2p, the number of base blocks, the vertices left out o
 
 ## What is still open
 
-A proof that K<sub>p</sub> minus these 7 vertices has a perfect matching for every prime p ≡ 3 (mod 4), p ≥ 23, p ≠ 31, would settle the cyclic SQS(2p) and SQS(4p) for all primes. The computation above supports it up to 10 000.
+A proof that K<sub>p</sub> minus these 7 vertices has a perfect matching for every prime p ≡ 3 (mod 4), p ≥ 23, p ≠ 31, would settle the cyclic SQS(2p) and SQS(4p) for all primes. The computation above supports it up to 20 000.
 
 ## Authorship
 

@@ -2,9 +2,9 @@
 
 [English](README.md) · [Página principal do repositório](../README.pt-BR.md)
 
-**Resultado (28 de dezembro de 2026).** Para todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 10 000 existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
+**Resultado (28 de dezembro de 2026).** Para todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 20 000 existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
 
-- Para 23 ≤ p ≤ 10 000, p ≠ 31, o programa [`csq2p.c`](csq2p.c) monta um SQS(2p) cíclico e o confere de dois jeitos independentes. [`results.txt`](results.txt) tem uma linha para cada primo p ≡ 3 (mod 4) de 19 a 10 000: 614 sistemas.
+- Para 23 ≤ p ≤ 20 000, p ≠ 31, o programa [`csq2p.c`](csq2p.c) monta um SQS(2p) cíclico e o confere de dois jeitos independentes. [`results.txt`](results.txt) tem uma linha para cada primo p ≡ 3 (mod 4) de 19 a 20 000: 1131 sistemas.
 - As ordens 22, 38 e 62 (p = 11, 19, 31) já eram conhecidas: não estão entre as ordens em aberto de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264), Teorema 4.6.
 - A ordem 4p sai da ordem 2p pela construção do dobro de C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), que vale porque 2p ≡ 2 ou 10 (mod 12).
 
@@ -39,7 +39,7 @@ Cada linha da saída dá p, 2p, o número de blocos-base, os vértices que ficam
 
 ## O que ainda falta
 
-Uma prova de que K<sub>p</sub> sem esses 7 vértices tem emparelhamento perfeito para todo primo p ≡ 3 (mod 4), p ≥ 23, p ≠ 31, resolveria os SQS(2p) e SQS(4p) cíclicos para todos os primos. A conta acima confirma isso até 10 000.
+Uma prova de que K<sub>p</sub> sem esses 7 vértices tem emparelhamento perfeito para todo primo p ≡ 3 (mod 4), p ≥ 23, p ≠ 31, resolveria os SQS(2p) e SQS(4p) cíclicos para todos os primos. A conta acima confirma isso até 20 000.
 
 ## Autoria
 
