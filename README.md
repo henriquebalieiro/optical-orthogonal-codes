@@ -8,7 +8,7 @@ This repository gives two things, as plain lists that anyone can check:
 
 - (n, 4, 2) optical orthogonal codes with the largest possible number of codewords, for the lengths **47, 53, 65, 76, 92 and 95**;
 - cyclic Steiner quadruple systems equal to their mirror image, **for every possible order from 10 to 2020**: 336 orders, among them 154 and 188. Each one also gives an optimal (n, 4, 2) code;
-- cyclic Steiner quadruple systems of orders **94, 118, 134, 136, 142, 158, 166 and 182**, where no system can be equal to its mirror image. They are in the folder [systems](systems), one block per line; the other blocks come from adding 1, 2, …, v − 1 (mod v).
+- cyclic Steiner quadruple systems of orders **94, 118, 134, 136, 142, 152, 158, 166, 182 and 184**, where no system can be equal to its mirror image. They are in the folder [systems](systems), one block per line; the other blocks come from adding 1, 2, …, v − 1 (mod v).
 
 An optical orthogonal code lets several devices share one optical fibre at the same time. A cycle has `n` time slots, and each device gets its own pattern of 4 light pulses. Any two patterns, and any pattern and a shifted copy of itself, overlap in at most 2 slots, so a receiver can tell them apart. Codes of this family are also used to tell fibre sensors apart ([2015](https://doi.org/10.1117/12.2194995), [2016](https://doi.org/10.7149/opa.49.1.17)).
 
@@ -69,9 +69,9 @@ These orders are given in full:
 | **154** | **here, 27 December 2026** |
 | **188** | **here, 27 December 2026** |
 | **94, 118, 134, 136, 142, 158, 166, 182** | **here, 27 December 2026** |
-| 152, 184 | no source found |
+| **152, 184** | **here, 28 December 2026** |
 
-If you know of an earlier source, or settle one of these orders, please open an issue and it will be cited here.
+With this, every order v ≡ 2 or 4 (mod 6) up to 200 has a cyclic system, except 8, 14 and 16, where none exists. If you know of an earlier source for any of these orders, please open an issue and it will be cited here.
 
 ## Check them
 
@@ -98,7 +98,7 @@ The folder [`lean/`](lean) proves with Lean 4, without any extra library:
 - the bound: for every `n`, no (n, 4, 2) code has more words than the bound allows;
 - that the codes of lengths 47, 53, 65, 76, 92 and 95 are codes and reach the bound;
 - that the systems of orders 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 and 284 are cyclic Steiner quadruple systems equal to their mirror image, and that each one gives a code that reaches the bound;
-- that the systems of orders 94, 118, 134, 136, 142, 158, 166 and 182, in the folder [systems](systems), are cyclic Steiner quadruple systems.
+- that the systems of orders 94, 118, 134, 136, 142, 152, 158, 166, 182 and 184, in the folder [systems](systems), are cyclic Steiner quadruple systems.
 
 ## How they were found
 

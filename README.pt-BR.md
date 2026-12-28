@@ -8,7 +8,7 @@ Este repositório traz duas coisas, em listas simples que qualquer pessoa pode c
 
 - códigos ópticos ortogonais (n, 4, 2) com o maior número possível de palavras, para os comprimentos **47, 53, 65, 76, 92 e 95**;
 - sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, **para todas as ordens possíveis de 10 a 2020**: 336 ordens, entre elas 154 e 188. Cada um também dá um código (n, 4, 2) ótimo;
-- sistemas cíclicos de quádruplas de Steiner de ordens **94, 118, 134, 136, 142, 158, 166 e 182**, em que nenhum sistema pode ser igual à própria imagem no espelho. Estão na pasta [systems](systems), um bloco por linha; os outros blocos saem somando 1, 2, …, v − 1 (mod v).
+- sistemas cíclicos de quádruplas de Steiner de ordens **94, 118, 134, 136, 142, 152, 158, 166, 182 e 184**, em que nenhum sistema pode ser igual à própria imagem no espelho. Estão na pasta [systems](systems), um bloco por linha; os outros blocos saem somando 1, 2, …, v − 1 (mod v).
 
 Um código óptico ortogonal deixa vários aparelhos usarem a mesma fibra óptica ao mesmo tempo. Um ciclo tem `n` posições no tempo, e cada aparelho recebe o seu próprio desenho de 4 pulsos de luz. Dois desenhos quaisquer, e um desenho e uma cópia deslocada dele mesmo, coincidem em no máximo 2 posições, e por isso o receptor consegue separar um do outro. Códigos dessa família também são usados para distinguir sensores em fibra ([2015](https://doi.org/10.1117/12.2194995), [2016](https://doi.org/10.7149/opa.49.1.17)).
 
@@ -69,9 +69,9 @@ Estas ordens estão aqui por inteiro:
 | **154** | **aqui, 27 de dezembro de 2026** |
 | **188** | **aqui, 27 de dezembro de 2026** |
 | **94, 118, 134, 136, 142, 158, 166, 182** | **aqui, 27 de dezembro de 2026** |
-| 152, 184 | nenhuma fonte encontrada |
+| **152, 184** | **aqui, 28 de dezembro de 2026** |
 
-Se você conhece uma fonte anterior, ou resolver uma dessas ordens, abra uma issue e ela será citada aqui.
+Assim, toda ordem v ≡ 2 ou 4 (mod 6) até 200 tem um sistema cíclico, menos 8, 14 e 16, em que não existe nenhum. Se você conhece uma fonte anterior para alguma dessas ordens, abra uma issue e ela será citada aqui.
 
 ## Como conferir
 
@@ -98,7 +98,7 @@ A pasta [`lean/`](lean) prova com o Lean 4, sem nenhuma biblioteca extra:
 - o limite: para todo `n`, nenhum código (n, 4, 2) tem mais palavras do que o limite permite;
 - que os códigos de comprimento 47, 53, 65, 76, 92 e 95 são códigos de verdade e chegam ao limite;
 - que os sistemas de ordem 28, 44, 76, 92, 124, 154, 172, 188, 236, 268 e 284 são sistemas cíclicos de quádruplas de Steiner iguais à própria imagem no espelho, e que cada um dá um código que chega ao limite;
-- que os sistemas de ordem 94, 118, 134, 136, 142, 158, 166 e 182, na pasta [systems](systems), são sistemas cíclicos de quádruplas de Steiner.
+- que os sistemas de ordem 94, 118, 134, 136, 142, 152, 158, 166, 182 e 184, na pasta [systems](systems), são sistemas cíclicos de quádruplas de Steiner.
 
 ## Como foram achados
 
