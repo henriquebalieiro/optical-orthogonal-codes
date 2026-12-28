@@ -110,8 +110,10 @@ The systems of order 4p with p = 7, 11, 19, 23, 31, 43, 47, 59, 67 and 71 were f
 
 ## How to cite
 
-> Henrique Balieiro. *Optimal optical orthogonal codes and cyclic Steiner quadruple systems.* 2026.
-> https://github.com/henriquebalieiro/optical-orthogonal-codes
+> Henrique Balieiro. *Optimal optical orthogonal codes and cyclic Steiner quadruple systems up to order 200.* Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.25712435
+
+The code and data of this repository are archived there too.
 
 ## Authorship
 
