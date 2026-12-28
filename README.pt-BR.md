@@ -77,15 +77,18 @@ Assim, toda ordem v ≡ 2 ou 4 (mod 6) até 200 tem um sistema cíclico, menos 8
 
 **Novo, 28 de dezembro de 2026: ordem 686.** Um sistema quádruplo de Steiner cíclico de ordem 686 = 2 · 7³ (19 523 blocos-base, 13 392 435 blocos, 53 569 740 trios, conferido por `check_cyclic.py`) está em [`systems/sqs_686.txt`](systems/sqs_686.txt).
 
+**Novo, 28 de dezembro de 2026: sSQS\*(2pq) estritamente cíclicos para primos p, q ≡ 3 (mod 4).** Todo sistema R-cíclico de ordem `v ≡ 2` ou `10 (mod 24)` é automaticamente um `sSQS*(v)` estritamente cíclico (sem órbitas curtas e com todos os `(v − 2)/4` blocos-pipa `{0, v/2, a, −a}`, como em [Feng, Chang e Ji (2008)](https://doi.org/10.1016/j.jcta.2008.03.003)). Isso cobre todas as **168** ordens desse tipo em `mirror_orders.csv` (incluindo **45** divisíveis por primos `≡ 3 mod 4`, das quais **37** têm ordem `2pq` de `98` a `1978`), gerando novas famílias infinitas por produto via Feng–Chang–Ji (2008) e Liu–Feng (2026). Todos os 17 sistemas explícitos para `pq ≤ 500` (`v = 98` a `994`), conferidos de forma independente por `check_ssqs_star.py` e `check_cyclic.py`, estão em [`ssqs-star/`](ssqs-star/README.pt-BR.md).
+
 ## Como conferir
 
 ```
 python check.py codes/*.txt
 python check_sqs.py codes/ooc_154.txt codes/ooc_188.txt
 python check_cyclic.py systems/*.txt
+python check_ssqs_star.py codes/ooc_154.txt ssqs-star/systems/*.txt
 ```
 
-O `check.py` mede as coincidências entre as palavras. O `check_sqs.py` monta todos os blocos, olha cada conjunto de três pontos e compara o sistema com a imagem dele no espelho. O `check_cyclic.py` faz a mesma conta para os arquivos da pasta `systems`, sem a imagem no espelho. Os três só precisam do Python 3.
+O `check.py` mede as coincidências entre as palavras. O `check_sqs.py` monta todos os blocos, olha cada conjunto de três pontos e compara o sistema com a imagem dele no espelho. O `check_cyclic.py` faz a mesma conta para os arquivos da pasta `systems`, sem a imagem no espelho. O `check_ssqs_star.py` confere a ciclicidade estrita (zero órbitas curtas), a cobertura exata dos trios passando por `0` e todos os blocos-pipa de sistemas `sSQS*(v)`. Os quatro só precisam do Python 3.
 
 Para construir qualquer outra ordem e conferir:
 

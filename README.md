@@ -77,15 +77,18 @@ With this, every order v ≡ 2 or 4 (mod 6) up to 200 has a cyclic system, excep
 
 **New, 28 December 2026: order 686.** A cyclic Steiner quadruple system of order 686 = 2 · 7³ (19 523 base blocks, 13 392 435 blocks, 53 569 740 triples, verified by `check_cyclic.py`) is in [`systems/sqs_686.txt`](systems/sqs_686.txt).
 
+**New, 28 December 2026: strictly cyclic sSQS\*(2pq) for primes p, q ≡ 3 (mod 4).** Every R-cyclic system of order `v ≡ 2` or `10 (mod 24)` is automatically a strictly cyclic `sSQS*(v)` (no short orbits, and all `(v − 2)/4` kite blocks `{0, v/2, a, −a}` present, as in [Feng, Chang and Ji (2008)](https://doi.org/10.1016/j.jcta.2008.03.003)). This covers all **168** such orders in `mirror_orders.csv` (including **45** divisible by primes `≡ 3 mod 4`, of which **37** have order `2pq` from `98` to `1978`), yielding new infinite product families via Feng–Chang–Ji (2008) and Liu–Feng (2026). All 17 explicit systems for `pq ≤ 500` (`v = 98` to `994`), verified independently by `check_ssqs_star.py` and `check_cyclic.py`, are in [`ssqs-star/`](ssqs-star/).
+
 ## Check them
 
 ```
 python check.py codes/*.txt
 python check_sqs.py codes/ooc_154.txt codes/ooc_188.txt
 python check_cyclic.py systems/*.txt
+python check_ssqs_star.py codes/ooc_154.txt ssqs-star/systems/*.txt
 ```
 
-`check.py` measures the overlaps between codewords. `check_sqs.py` builds every block, looks at every set of three points, and compares the system with its mirror image. `check_cyclic.py` does the same count for the files in `systems`, without the mirror image. All three need nothing beyond Python 3.
+`check.py` measures the overlaps between codewords. `check_sqs.py` builds every block, looks at every set of three points, and compares the system with its mirror image. `check_cyclic.py` does the same count for the files in `systems`, without the mirror image. `check_ssqs_star.py` verifies strict cyclicity (no short orbits), exact triple coverage through `0`, and all kite blocks for `sSQS*(v)` systems. All four need nothing beyond Python 3.
 
 To build any other order and check it:
 
