@@ -5,14 +5,14 @@
 **Resultados (28 de dezembro de 2026).**
 
 <!-- q11:resumo -->
-- **Todos os primos p ≡ 11 (mod 12) até 5 000 000 (87 135 primos):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
+- **Todos os primos p ≡ 11 (mod 12) até 7 000 000 (119 213 primos):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
   - Para 11 ≤ p ≤ 20 000, os sistemas já eram conhecidos (p = 11) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
-  - Para todos os 87 127 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 5 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 87 133 linhas de p = 47 a 5 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000) e [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000).
+  - Para todos os 119 205 primos p ≡ 11 (mod 12) com 167 ≤ p ≤ 7 000 000, o programa [`quotient_p11.c`](quotient_p11.c) certifica as condições (Q1) e (Q2) no grafo quociente G<sub>p</sub> para o remendo decomponível de 3 vértices R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), sem nenhuma falha. Pelo Lema da Flor Levantada abaixo, cada certificado dá um emparelhamento perfeito explícito de K<sub>p</sub> − R<sub>3</sub>, e portanto um SQS(2p) e um SQS(4p) cíclicos. Todas as 119 211 linhas de p = 47 a 7 000 000 estão em [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000), [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000) e [`results_p11_5M_7M.txt`](results_p11_5M_7M.txt) (5 000 000 < p ≤ 7 000 000).
 <!-- /q11:resumo -->
-- **Todos os primos p ≡ 7 (mod 12) até 1 000 000 (19 666 primos, 19 ≤ p ≤ 1 000 000):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
+- **Todos os primos p ≡ 7 (mod 12) até 3 000 000 (54 259 primos, 19 ≤ p ≤ 3 000 000):** existe um sistema quádruplo de Steiner cíclico de ordem 2p e um de ordem 4p.
   - Para 19 ≤ p ≤ 211, os sistemas já eram conhecidos (p = 19, 31 de [Feng e Chang (2011)](https://doi.org/10.1002/jcd.20264), Teorema 4.6) ou foram montados e conferidos diretamente pelo [`csq2p.c`](csq2p.c) (43 ≤ p ≤ 211, registrados em [`results.txt`](results.txt) até 20 000).
-  - Para todos os 19 654 primos p ≡ 7 (mod 12) com 223 ≤ p ≤ 1 000 000, o programa [`quotient_p7.c`](quotient_p7.c) certifica as condições (Q1<sub>7</sub>), (Q2<sub>7a</sub>) e (Q2<sub>7b</sub>) no grafo quociente reduzido G*<sub>p</sub> (19 653 com R<sub>3</sub> e 1 com R<sub>5</sub> em p = 1327, sem nenhuma falha). Todas as 19 666 linhas de p = 19 a 1 000 000 estão em [`results_p7_1M.txt`](results_p7_1M.txt).
-  - Juntando com p ≡ 11 (mod 12) acima, SQS(2p) e SQS(4p) cíclicos estão agora certificados para **todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 1 000 000** (39 320 primos).
+  - Para todos os 54 247 primos p ≡ 7 (mod 12) com 223 ≤ p ≤ 3 000 000, o programa [`quotient_p7.c`](quotient_p7.c) certifica as condições (Q1<sub>7</sub>), (Q2<sub>7a</sub>) e (Q2<sub>7b</sub>) no grafo quociente reduzido G*<sub>p</sub> (54 246 com R<sub>3</sub> e 1 com R<sub>5</sub> em p = 1327, sem nenhuma falha). Todas as 54 259 linhas de p = 19 a 3 000 000 estão em [`results_p7_1M.txt`](results_p7_1M.txt) (19 ≤ p ≤ 1 000 000) e [`results_p7_1M_3M.txt`](results_p7_1M_3M.txt) (1 000 000 < p ≤ 3 000 000).
+  - Juntando com p ≡ 11 (mod 12) acima, SQS(2p) e SQS(4p) cíclicos estão agora certificados para **todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 3 000 000** (108 530 primos).
 - **Ordem 4p:** em todos os casos, o SQS(4p) cíclico sai do SQS(2p) cíclico pela construção do dobro de C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), pois 2p ≡ 2 ou 10 (mod 12).
 
 Para os primos p ≡ 1 (mod 4), [H. Liu e T. Feng (2026)](https://arxiv.org/abs/2610.25951) provam que existe SQS(2p) cíclico para todo p. Na Seção 7 eles observam que a existência de SQS(2p) e SQS(4p) cíclicos não está resolvida para todos os primos p ≡ 7 ou 11 (mod 12). São exatamente os primos p ≡ 3 (mod 4) tratados aqui.
@@ -69,10 +69,10 @@ Como g tem ordem N em M<sub>p</sub>, os inícios h<sub>0</sub> g<sup>2j+1</sup> 
 <!-- q11:pontes -->
 ### Estatística de pontes
 
-Entre todos os 87 133 primos p ≡ 11 (mod 12) em [47, 5 000 000]:
+Entre todos os 119 211 primos p ≡ 11 (mod 12) em [47, 7 000 000]:
 
-- Todo primo com 167 ≤ p ≤ 5 000 000 (87 127 de 87 127) satisfaz (Q1) e (Q2) usando apenas R<sub>3</sub>.
-- Para todo primo da faixa exceto p = 71, o grafo quociente G<sub>p</sub> tem **0 pontes** quando p ≡ ±2 (mod 5) (43 569 primos) e **exatamente 1 ponte** quando p ≡ ±1 (mod 5) (43 563 primos, correspondendo ao vértice da razão áurea ρ² + ρ − 1 = 0 com laço). Para p = 71: V = 11, 2 pontes.
+- Todo primo com 167 ≤ p ≤ 7 000 000 (119 205 de 119 205) satisfaz (Q1) e (Q2) usando apenas R<sub>3</sub>.
+- Para todo primo da faixa exceto p = 71, o grafo quociente G<sub>p</sub> tem **0 pontes** quando p ≡ ±2 (mod 5) (59 597 primos) e **exatamente 1 ponte** quando p ≡ ±1 (mod 5) (59 613 primos, correspondendo ao vértice da razão áurea ρ² + ρ − 1 = 0 com laço). Para p = 71: V = 11, 2 pontes.
 <!-- /q11:pontes -->
 
 ## Método do grafo quociente para p ≡ 7 (mod 12)
@@ -87,7 +87,7 @@ Para um remendo decomponível R = {r*} ∪ e<sub>1</sub> ∪ … ∪ e<sub>t</su
 
 Levantar C<sub>1</sub> deixa apenas r* descoberto na fibra(w). Em cada coclasse cH de H (de ordem 3d, d ímpar), deixar os d deslocamentos consecutivos {c g<sub>2</sub><sup>0</sup>, …, c g<sub>2</sub><sup>d−1</sup>} descobertos dá um transversal R<sub>c</sub> de W em cH, enquanto os 2d deslocamentos restantes são casados em d pares disjuntos pelos caminhos aumentantes levantados de C<sub>2</sub>. A união R = ⋃ R<sub>c</sub> cobre cada vértice de V(ζ) exatamente uma vez, produzindo um emparelhamento perfeito de K<sub>p</sub> − R.
 
-Entre todos os 19 666 primos p ≡ 7 (mod 12) em [19, 1 000 000], todo primo p ≥ 223 passa sem nenhuma falha (19 653 R<sub>3</sub>, 1 R<sub>5</sub> em p = 1327). Em G*<sub>p</sub>, p ≡ ±2 (mod 5) tem **0 pontes** (9 803/9 803) e p ≡ ±1 (mod 5) tem **exatamente 1 ponte** (9 862/9 863; exceção única p = 31, V = 4, 2 pontes).
+Entre todos os 54 259 primos p ≡ 7 (mod 12) em [19, 3 000 000], todo primo p ≥ 223 passa sem nenhuma falha (54 246 R<sub>3</sub>, 1 R<sub>5</sub> em p = 1327). Em G*<sub>p</sub>, p ≡ ±2 (mod 5) tem **0 pontes** (27 137/27 137) e p ≡ ±1 (mod 5) tem **exatamente 1 ponte** (27 121/27 122; exceção única p = 31, V = 4, 2 pontes).
 
 ## Como reproduzir e conferir
 
@@ -113,6 +113,9 @@ python verify_quotient.py --range 1000001 3000000 results_p11_1M_3M.txt certs
 for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 3000001 5000000 8 $r --bridges --cert certs 0 --cert-stride 10000 > part_$r.txt & done; wait
 sort -n part_*.txt > results_p11_3M_5M.txt; rm part_*.txt
 python verify_quotient.py --range 3000001 5000000 results_p11_3M_5M.txt certs
+for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 5000001 7000000 8 $r --bridges --cert certs 0 --cert-stride 10000 > part_$r.txt & done; wait
+sort -n part_*.txt > results_p11_5M_7M.txt; rm part_*.txt
+python verify_quotient.py --range 5000001 7000000 results_p11_5M_7M.txt certs
 ```
 
 Cada faixa roda em 8 processos. A busca do ciclo ímpar usa um gerador pseudoaleatório de semente fixa, cujo estado passa de um primo para o seguinte dentro de cada processo; por isso as duas colunas do ciclo dependem de como a faixa é dividida: com outra divisão, alguns primos recebem outro ciclo, igualmente válido. Os arquivos publicados começam com um cabeçalho de 3 linhas, que o `verify_quotient.py` ignora.
