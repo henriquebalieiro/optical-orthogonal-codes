@@ -73,6 +73,8 @@ Estas ordens estão aqui por inteiro:
 
 Assim, toda ordem v ≡ 2 ou 4 (mod 6) até 200 tem um sistema cíclico, menos 8, 14 e 16, em que não existe nenhum. Se você conhece uma fonte anterior para alguma dessas ordens, abra uma issue e ela será citada aqui.
 
+**Novo, 28 de dezembro de 2026: ordens 2p e 4p.** Para todo primo p ≡ 3 (mod 4) com 11 ≤ p ≤ 10 000 existe um sistema cíclico de ordem 2p e um de ordem 4p. A construção, o programa e as conferências estão em [`cyclic-sqs-2p/`](cyclic-sqs-2p/README.pt-BR.md).
+
 ## Como conferir
 
 ```
