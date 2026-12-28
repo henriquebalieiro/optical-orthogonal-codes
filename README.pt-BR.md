@@ -73,7 +73,9 @@ Estas ordens estão aqui por inteiro:
 
 Assim, toda ordem v ≡ 2 ou 4 (mod 6) até 200 tem um sistema cíclico, menos 8, 14 e 16, em que não existe nenhum. Se você conhece uma fonte anterior para alguma dessas ordens, abra uma issue e ela será citada aqui.
 
-**Novo, 28 de dezembro de 2026: ordens 2p e 4p.** Existe um sistema cíclico de ordem 2p e um de ordem 4p para todo primo p ≡ 11 (mod 12) com 11 ≤ p ≤ 10 000 000 (166 214 primos, certificados pelo grafo quociente e pelo Lema da Flor Levantada) e para todo primo p ≡ 7 (mod 12) com 11 ≤ p ≤ 20 000. A prova do lema, os programas, os resultados e as conferências independentes estão em [`cyclic-sqs-2p/`](cyclic-sqs-2p/README.pt-BR.md).
+**Novo, 28 de dezembro de 2026: ordens 2p e 4p.** Existe um sistema cíclico de ordem 2p e um de ordem 4p para todo primo p ≡ 11 (mod 12) com 11 ≤ p ≤ 10 000 000 (166 214 primos, certificados pelo grafo quociente e pelo Lema da Flor Levantada) e para todo primo p ≡ 7 (mod 12) com 19 ≤ p ≤ 5 000 000 (87 182 primos; todos os 174 317 primos p ≡ 3 mod 4 com 11 ≤ p ≤ 5 000 000). A prova do lema, os programas, os resultados e as conferências independentes estão em [`cyclic-sqs-2p/`](cyclic-sqs-2p/README.pt-BR.md).
+
+**Novo, 28 de dezembro de 2026: ordem 686.** Um sistema quádruplo de Steiner cíclico de ordem 686 = 2 · 7³ (19 523 blocos-base, 13 392 435 blocos, 53 569 740 trios, conferido por `check_cyclic.py`) está em [`systems/sqs_686.txt`](systems/sqs_686.txt).
 
 ## Como conferir
 
