@@ -73,7 +73,7 @@ These orders are given in full:
 
 With this, every order v ≡ 2 or 4 (mod 6) up to 200 has a cyclic system, except 8, 14 and 16, where none exists. If you know of an earlier source for any of these orders, please open an issue and it will be cited here.
 
-**New, 28 December 2026: orders 2p and 4p.** There is a cyclic system of order 2p and one of order 4p for every prime p ≡ 11 (mod 12) with 11 ≤ p ≤ 3 000 000 (54 271 primes, certified via the quotient graph and the Lifted Flower Lemma) and for every prime p ≡ 7 (mod 12) with 11 ≤ p ≤ 20 000. The proof of the lemma, programs, results and independent checks are in [`cyclic-sqs-2p/`](cyclic-sqs-2p/).
+**New, 28 December 2026: orders 2p and 4p.** There is a cyclic system of order 2p and one of order 4p for every prime p ≡ 11 (mod 12) with 11 ≤ p ≤ 5 000 000 (87 135 primes, certified via the quotient graph and the Lifted Flower Lemma) and for every prime p ≡ 7 (mod 12) with 11 ≤ p ≤ 20 000. The proof of the lemma, programs, results and independent checks are in [`cyclic-sqs-2p/`](cyclic-sqs-2p/).
 
 ## Check them
 

@@ -5,9 +5,9 @@
 **Results (28 December 2026).**
 
 <!-- q11:resumo -->
-- **All primes p ≡ 11 (mod 12) up to 3 000 000 (54 271 primes):** there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
+- **All primes p ≡ 11 (mod 12) up to 5 000 000 (87 135 primes):** there is a cyclic Steiner quadruple system of order 2p and one of order 4p.
   - For 11 ≤ p ≤ 20 000, the systems are known (p = 11) or built and checked directly by [`csq2p.c`](csq2p.c) (23 ≤ p ≤ 20 000).
-  - For all 54 263 primes p ≡ 11 (mod 12) with 167 ≤ p ≤ 3 000 000, [`quotient_p11.c`](quotient_p11.c) certifies conditions (Q1) and (Q2) on the quotient graph G<sub>p</sub> for the 3-vertex decomposable patch R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), with zero failures. By the Lifted Flower Lemma below, each certificate gives an explicit perfect matching of K<sub>p</sub> − R<sub>3</sub>, and hence a cyclic SQS(2p) and a cyclic SQS(4p). All 54 269 lines from p = 47 to 3 000 000 are in [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000) and [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000).
+  - For all 87 127 primes p ≡ 11 (mod 12) with 167 ≤ p ≤ 5 000 000, [`quotient_p11.c`](quotient_p11.c) certifies conditions (Q1) and (Q2) on the quotient graph G<sub>p</sub> for the 3-vertex decomposable patch R<sub>3</sub> ([`patch_r3_k10.json`](patch_r3_k10.json)), with zero failures. By the Lifted Flower Lemma below, each certificate gives an explicit perfect matching of K<sub>p</sub> − R<sub>3</sub>, and hence a cyclic SQS(2p) and a cyclic SQS(4p). All 87 133 lines from p = 47 to 5 000 000 are in [`results_p11_1M.txt`](results_p11_1M.txt) (47 ≤ p ≤ 1 000 000), [`results_p11_1M_3M.txt`](results_p11_1M_3M.txt) (1 000 000 < p ≤ 3 000 000) and [`results_p11_3M_5M.txt`](results_p11_3M_5M.txt) (3 000 000 < p ≤ 5 000 000).
 <!-- /q11:resumo -->
 - **All primes p ≡ 7 (mod 12) up to 20 000:** there is a cyclic SQS(2p) and a cyclic SQS(4p) for every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 20 000 ([`results.txt`](results.txt): 1131 systems built and checked directly by [`csq2p.c`](csq2p.c), together with the already known orders 22, 38 and 62 for p = 11, 19, 31 from [Feng and Chang (2011)](https://doi.org/10.1002/jcd.20264), Theorem 4.6).
 - **Order 4p:** in all cases, a cyclic SQS(4p) follows from a cyclic SQS(2p) by the doubling construction of C. J. Cho (*On cyclic Steiner quadruple systems*, Ars Combin. 10 (1980) 123–130), since 2p ≡ 2 or 10 (mod 12).
@@ -66,10 +66,10 @@ Because g has order N in M<sub>p</sub>, the starting elements h<sub>0</sub> g<su
 <!-- q11:pontes -->
 ### Bridge statistics
 
-Over all 54 269 primes p ≡ 11 (mod 12) in [47, 3 000 000]:
+Over all 87 133 primes p ≡ 11 (mod 12) in [47, 5 000 000]:
 
-- Every prime with 167 ≤ p ≤ 3 000 000 (54 263 of 54 263) satisfies (Q1) and (Q2) using R<sub>3</sub> alone.
-- For every prime in this range except p = 71, the quotient graph G<sub>p</sub> has **0 bridges** when p ≡ ±2 (mod 5) (27 130 primes) and **exactly 1 bridge** when p ≡ ±1 (mod 5) (27 138 primes, corresponding to the golden-ratio vertex ρ² + ρ − 1 = 0 with a loop). For p = 71: V = 11, 2 bridges.
+- Every prime with 167 ≤ p ≤ 5 000 000 (87 127 of 87 127) satisfies (Q1) and (Q2) using R<sub>3</sub> alone.
+- For every prime in this range except p = 71, the quotient graph G<sub>p</sub> has **0 bridges** when p ≡ ±2 (mod 5) (43 569 primes) and **exactly 1 bridge** when p ≡ ±1 (mod 5) (43 563 primes, corresponding to the golden-ratio vertex ρ² + ρ − 1 = 0 with a loop). For p = 71: V = 11, 2 bridges.
 <!-- /q11:pontes -->
 
 ## How to reproduce and verify
@@ -93,6 +93,9 @@ python verify_quotient.py --range 47 1000000 results_p11_1M.txt certs
 for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 1000001 3000000 8 $r --bridges --cert certs 0 --cert-stride 6000 > part_$r.txt & done; wait
 sort -n part_*.txt > results_p11_1M_3M.txt; rm part_*.txt
 python verify_quotient.py --range 1000001 3000000 results_p11_1M_3M.txt certs
+for r in 0 1 2 3 4 5 6 7; do ./quotient_p11 3000001 5000000 8 $r --bridges --cert certs 0 --cert-stride 10000 > part_$r.txt & done; wait
+sort -n part_*.txt > results_p11_3M_5M.txt; rm part_*.txt
+python verify_quotient.py --range 3000001 5000000 results_p11_3M_5M.txt certs
 ```
 
 Each range runs in 8 processes. The odd-cycle search uses a pseudo-random generator with a fixed seed whose state carries over from one prime to the next inside each process, so the two cycle columns depend on how the range is split: with another split, a few primes get a different cycle, equally valid. The published files start with a 3-line header, which `verify_quotient.py` skips.
