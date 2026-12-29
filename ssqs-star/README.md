@@ -63,6 +63,7 @@ Additional verified datasets in this folder:
 
 - **`summary_f2_pq_1300.json`:** summary of all **46/46** strictly cyclic `sSQS*(2pq)` for `p, q ≡ 3 (mod 4)` with `pq ≤ 1300` (`41/41` distinct `p ≠ q` and `5/5` squares `m ∈ {49, 121, 361, 529, 961}`, `v = 98` to `2546`, zero failures), independently checked by derived `STS(0)` verification and the fast C bitset verifier [`confere_ciclico_fast.c`](confere_ciclico_fast.c) (up to `2 747 337 680` triples for `v = 2546`).
 - **`results_f2_p11_5M.txt` & `quotient_f2_p11.c`:** quotient sweep of `K_p − T(−2)` for all **87 133** primes `p ≡ 11 (mod 12)` in `[47, 5 000 000]` (`87 132` certified `T2`, unique exception `p = 59`, **zero failures for `71 ≤ p ≤ 4 999 871`**).
+- **`results_f2_p7_5M.txt` & `quotient_f2_p7.c`:** quotient sweep of `K_p − T(−2)` for all **87 180** primes `p ≡ 7 (mod 12)` in `[43, 5 000 000]` (`87 174` certified `T2`, 6 small exceptions `< 163`: `43, 67, 79, 127, 139, 151`, **zero failures for `163 ≤ p ≤ 4 999 999`**). Together, **all 174 313 primes `p ≡ 3 (mod 4)` in `[43, 5 000 000]`** are covered (`174 306` certified `T2`, zero failures `≥ 163`).
 - **`summary_f3_14p_200.json`:** summary of all **21/21** cyclic `SQS(14p)` for primes `p ≡ 1 (mod 4) ≤ 200` (`v = 70` to `2758`, zero failures, up to `873 170 389` blocks and `3 492 681 556` triples), checked by `confere_ciclico_fast.c` and derived `STS(0)`.
 
 ## Authorship
