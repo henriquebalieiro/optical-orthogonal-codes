@@ -52,6 +52,19 @@ python ../check_cyclic.py systems/*.txt
 
 O `check_ssqs_star.py` confere a cobertura exata dos trios que passam por `0`, o tamanho completo `v` de toda órbita (zero órbitas curtas), a presença de todos os `(v − 2)/4` blocos-pipa `{0, v/2, a, −a}`, a cobertura direta de todos os trios isósceles e diametrais pelas pipas e a propriedade R-cíclica. O `check_cyclic.py` confere todos os trios em `Z_v` por força bruta.
 
+## Extensão até `pq ≤ 1300`, `m = p²` e `K_p − T(−2)` até 5 000 000 (29 de dezembro de 2026)
+
+Duas peças `K₄` universais explícitas reduzem **tanto** `p ≠ q` **quanto** `p = q` ao mesmo grafo quociente `K_p − T(−2)` (removendo o único vértice `T(−2)` de grau 2 em `K_p`):
+
+- **Primos distintos `p ≠ q` (`p, q ≡ 3 mod 4`, `p, q ≥ 7`):** por CRT em `Z_{pq}`, `(a, b, c, x) = ((1 mod p, 2 mod q), 1, (1 mod p, −1 mod q), (2 mod p, 1 mod q))` atinge `T(−2)` em `P_p` e em `P_q`, e remove dois vértices de `P_{pq}`.
+- **Quadrados primos `p = q` (`m = p²`, `p ≥ 7`):** `(a, b, c, x) = (−2, 1, p − 1, 1 + 2p) (mod p²)` atinge `T(−2)` em `P_p` e remove três vértices de `P_{p²}`.
+
+Dados adicionais verificados nesta pasta:
+
+- **`summary_f2_pq_1300.json`:** resumo de todos os **46/46** `sSQS*(2pq)` estritamente cíclicos para `p, q ≡ 3 (mod 4)` com `pq ≤ 1300` (`41/41` distintos `p ≠ q` e `5/5` quadrados `m ∈ {49, 121, 361, 529, 961}`, `v = 98` até `2546`, zero falhas), conferidos de forma independente pelo `STS(0)` derivado e pelo verificador rápido em C com bitset [`confere_ciclico_fast.c`](confere_ciclico_fast.c) (até `2 747 337 680` trios em `v = 2546`).
+- **`results_f2_p11_5M.txt` e `quotient_f2_p11.c`:** varredura quociente de `K_p − T(−2)` para todos os **87 133** primos `p ≡ 11 (mod 12)` em `[47, 5 000 000]` (`87 132` certificados `T2`, única exceção `p = 59`, **zero falhas para `71 ≤ p ≤ 4 999 871`**).
+- **`summary_f3_14p_200.json`:** resumo de todos os **21/21** `CSQS(14p)` para primos `p ≡ 1 (mod 4) ≤ 200` (`v = 70` até `2758`, zero falhas, até `873 170 389` blocos e `3 492 681 556` trios), conferidos por `confere_ciclico_fast.c` e `STS(0)` derivado.
+
 ## Autoria
 
 **Autoria:** Henrique Balieiro, que iniciou e conduziu o projeto.

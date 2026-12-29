@@ -79,6 +79,8 @@ Assim, toda ordem v ≡ 2 ou 4 (mod 6) até 200 tem um sistema cíclico, menos 8
 
 **Novo, 28 de dezembro de 2026: sSQS\*(2pq) estritamente cíclicos para primos p, q ≡ 3 (mod 4).** Todo sistema R-cíclico de ordem `v ≡ 2` ou `10 (mod 24)` é automaticamente um `sSQS*(v)` estritamente cíclico (sem órbitas curtas e com todos os `(v − 2)/4` blocos-pipa `{0, v/2, a, −a}`, como em [Feng, Chang e Ji (2008)](https://doi.org/10.1016/j.jcta.2008.03.003)). Isso cobre todas as **168** ordens desse tipo em `mirror_orders.csv` (incluindo **45** divisíveis por primos `≡ 3 mod 4`, das quais **37** têm ordem `2pq` de `98` a `1978`), gerando novas famílias infinitas por produto via Feng–Chang–Ji (2008) e Liu–Feng (2026). Todos os 17 sistemas explícitos para `pq ≤ 500` (`v = 98` a `994`), conferidos de forma independente por `check_ssqs_star.py` e `check_cyclic.py`, estão em [`ssqs-star/`](ssqs-star/README.pt-BR.md).
 
+**Novo, 29 de dezembro de 2026: `sSQS*(2pq)` até `pq ≤ 1300`, `K_p − T(−2)` até 5 000 000 e `CSQS(14p)` até `v = 2758`.** Peças `K₄` universais explícitas reduzem tanto `p ≠ q` quanto `p = q` a `K_p − T(−2)`, fechando **46/46** `sSQS*(2pq)` para todos os `p, q ≡ 3 (mod 4)` com `pq ≤ 1300` (`41/41` distintos `p ≠ q`, `5/5` quadrados `m = p²`, zero falhas) e certificando `K_p − T(−2)` para **87 132 / 87 133** primos `p ≡ 11 (mod 12)` em `[47, 5 000 000]` (única exceção `p = 59`, zero falhas `≥ 71`). Todos os **21/21** `CSQS(14p)` para `p ≡ 1 (mod 4) ≤ 200` (`v = 70` a `2758`, até `3,49 bilhões` de trios) também estão verificados. Os resumos, `results_f2_p11_5M.txt`, `quotient_f2_p11.c` e o verificador rápido em C com bitset `confere_ciclico_fast.c` estão em [`ssqs-star/`](ssqs-star/README.pt-BR.md).
+
 ## Como conferir
 
 ```

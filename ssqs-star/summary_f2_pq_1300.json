@@ -1,0 +1,802 @@
+{
+  "description": "All 46 strictly cyclic sSQS*(2pq) for primes p, q = 3 (mod 4) with pq <= 1300 (v <= 2600), zero failures.",
+  "count": 46,
+  "distinct_pq_count": 41,
+  "square_p2_count": 5,
+  "quotient_p11_5M": {
+    "range": [
+      47,
+      5000000
+    ],
+    "total_primes": 87133,
+    "T2_ok": 87132,
+    "exceptions": [
+      59
+    ],
+    "failures_ge_71": 0
+  },
+  "systems": [
+    {
+      "p": 7,
+      "q": 7,
+      "m": 49,
+      "v": 98,
+      "kind": "p=q",
+      "piece": [
+        47,
+        1,
+        6,
+        15
+      ],
+      "n_orbits": 388,
+      "blocks": 38024,
+      "triples": 152096,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 11,
+      "m": 77,
+      "v": 154,
+      "kind": "p!=q",
+      "piece": [
+        41,
+        34,
+        20,
+        66
+      ],
+      "n_orbits": 969,
+      "blocks": 149226,
+      "triples": 596904,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 11,
+      "q": 11,
+      "m": 121,
+      "v": 242,
+      "kind": "p=q",
+      "piece": [
+        119,
+        1,
+        10,
+        23
+      ],
+      "n_orbits": 2410,
+      "blocks": 583220,
+      "triples": 2332880,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 19,
+      "m": 133,
+      "v": 266,
+      "kind": "p!=q",
+      "piece": [
+        67,
+        39,
+        123,
+        85
+      ],
+      "n_orbits": 2915,
+      "blocks": 775390,
+      "triples": 3101560,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 7,
+      "q": 23,
+      "m": 161,
+      "v": 322,
+      "kind": "p!=q",
+      "piece": [
+        74,
+        67,
+        18,
+        72
+      ],
+      "n_orbits": 4280,
+      "blocks": 1378160,
+      "triples": 5512640,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 11,
+      "q": 19,
+      "m": 209,
+      "v": 418,
+      "kind": "p!=q",
+      "piece": [
+        7,
+        197,
+        159,
+        193
+      ],
+      "n_orbits": 7228,
+      "blocks": 3021304,
+      "triples": 12085216,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 7,
+      "q": 31,
+      "m": 217,
+      "v": 434,
+      "kind": "p!=q",
+      "piece": [
+        61,
+        33,
+        166,
+        191
+      ],
+      "n_orbits": 7794,
+      "blocks": 3382596,
+      "triples": 13530384,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 11,
+      "q": 23,
+      "m": 253,
+      "v": 506,
+      "kind": "p!=q",
+      "piece": [
+        50,
+        28,
+        248,
+        46
+      ],
+      "n_orbits": 10605,
+      "blocks": 5366130,
+      "triples": 21464520,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 7,
+      "q": 43,
+      "m": 301,
+      "v": 602,
+      "kind": "p!=q",
+      "piece": [
+        239,
+        232,
+        155,
+        103
+      ],
+      "n_orbits": 15025,
+      "blocks": 9045050,
+      "triples": 36180200,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 7,
+      "q": 47,
+      "m": 329,
+      "v": 658,
+      "kind": "p!=q",
+      "piece": [
+        96,
+        19,
+        257,
+        274
+      ],
+      "n_orbits": 17958,
+      "blocks": 11816364,
+      "triples": 47265456,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 11,
+      "q": 31,
+      "m": 341,
+      "v": 682,
+      "kind": "p!=q",
+      "piece": [
+        1,
+        309,
+        232,
+        181
+      ],
+      "n_orbits": 19295,
+      "blocks": 13159190,
+      "triples": 52636760,
+      "verifier": "check_ssqs_star.py+check_cyclic.py"
+    },
+    {
+      "p": 19,
+      "q": 19,
+      "m": 361,
+      "v": 722,
+      "kind": "p=q",
+      "piece": [
+        359,
+        1,
+        18,
+        39
+      ],
+      "n_orbits": 21630,
+      "blocks": 15616860,
+      "triples": 62467440,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 59,
+      "m": 413,
+      "v": 826,
+      "kind": "p!=q",
+      "piece": [
+        120,
+        1,
+        176,
+        296
+      ],
+      "n_orbits": 28325,
+      "blocks": 23396450,
+      "triples": 93585800,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 19,
+      "q": 23,
+      "m": 437,
+      "v": 874,
+      "kind": "p!=q",
+      "piece": [
+        324,
+        1,
+        229,
+        116
+      ],
+      "n_orbits": 31719,
+      "blocks": 27722406,
+      "triples": 110889624,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 67,
+      "m": 469,
+      "v": 938,
+      "kind": "p!=q",
+      "piece": [
+        337,
+        1,
+        267,
+        135
+      ],
+      "n_orbits": 36543,
+      "blocks": 34277334,
+      "triples": 137109336,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 43,
+      "m": 473,
+      "v": 946,
+      "kind": "p!=q",
+      "piece": [
+        45,
+        1,
+        386,
+        431
+      ],
+      "n_orbits": 37170,
+      "blocks": 35162820,
+      "triples": 140651280,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 71,
+      "m": 497,
+      "v": 994,
+      "kind": "p!=q",
+      "piece": [
+        428,
+        1,
+        141,
+        72
+      ],
+      "n_orbits": 41044,
+      "blocks": 40797736,
+      "triples": 163190944,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 47,
+      "m": 517,
+      "v": 1034,
+      "kind": "p!=q",
+      "piece": [
+        331,
+        1,
+        375,
+        189
+      ],
+      "n_orbits": 44419,
+      "blocks": 45929246,
+      "triples": 183716984,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 23,
+      "q": 23,
+      "m": 529,
+      "v": 1058,
+      "kind": "p=q",
+      "piece": [
+        527,
+        1,
+        22,
+        47
+      ],
+      "n_orbits": 46508,
+      "blocks": 49205464,
+      "triples": 196821856,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 79,
+      "m": 553,
+      "v": 1106,
+      "kind": "p!=q",
+      "piece": [
+        239,
+        1,
+        78,
+        317
+      ],
+      "n_orbits": 50830,
+      "blocks": 56217980,
+      "triples": 224871920,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 83,
+      "m": 581,
+      "v": 1162,
+      "kind": "p!=q",
+      "piece": [
+        85,
+        1,
+        414,
+        499
+      ],
+      "n_orbits": 56115,
+      "blocks": 65205630,
+      "triples": 260822520,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 19,
+      "q": 31,
+      "m": 589,
+      "v": 1178,
+      "kind": "p!=q",
+      "piece": [
+        343,
+        1,
+        495,
+        249
+      ],
+      "n_orbits": 57673,
+      "blocks": 67938794,
+      "triples": 271755176,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 59,
+      "m": 649,
+      "v": 1298,
+      "kind": "p!=q",
+      "piece": [
+        474,
+        1,
+        353,
+        178
+      ],
+      "n_orbits": 70038,
+      "blocks": 90909324,
+      "triples": 363637296,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 23,
+      "q": 31,
+      "m": 713,
+      "v": 1426,
+      "kind": "p!=q",
+      "piece": [
+        622,
+        1,
+        185,
+        94
+      ],
+      "n_orbits": 84550,
+      "blocks": 120568300,
+      "triples": 482273200,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 103,
+      "m": 721,
+      "v": 1442,
+      "kind": "p!=q",
+      "piece": [
+        414,
+        1,
+        617,
+        310
+      ],
+      "n_orbits": 86460,
+      "blocks": 124675320,
+      "triples": 498701280,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 67,
+      "m": 737,
+      "v": 1474,
+      "kind": "p!=q",
+      "piece": [
+        672,
+        1,
+        133,
+        68
+      ],
+      "n_orbits": 90344,
+      "blocks": 133167056,
+      "triples": 532668224,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 107,
+      "m": 749,
+      "v": 1498,
+      "kind": "p!=q",
+      "piece": [
+        323,
+        1,
+        106,
+        429
+      ],
+      "n_orbits": 93313,
+      "blocks": 139782874,
+      "triples": 559131496,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 71,
+      "m": 781,
+      "v": 1562,
+      "kind": "p!=q",
+      "piece": [
+        144,
+        1,
+        496,
+        640
+      ],
+      "n_orbits": 101465,
+      "blocks": 158488330,
+      "triples": 633953320,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 19,
+      "q": 43,
+      "m": 817,
+      "v": 1634,
+      "kind": "p!=q",
+      "piece": [
+        647,
+        1,
+        343,
+        173
+      ],
+      "n_orbits": 111044,
+      "blocks": 181445896,
+      "triples": 725783584,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 79,
+      "m": 869,
+      "v": 1738,
+      "kind": "p!=q",
+      "piece": [
+        397,
+        1,
+        78,
+        475
+      ],
+      "n_orbits": 125643,
+      "blocks": 218367534,
+      "triples": 873470136,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 127,
+      "m": 889,
+      "v": 1778,
+      "kind": "p!=q",
+      "piece": [
+        764,
+        1,
+        253,
+        128
+      ],
+      "n_orbits": 131498,
+      "blocks": 233803444,
+      "triples": 935213776,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 19,
+      "q": 47,
+      "m": 893,
+      "v": 1786,
+      "kind": "p!=q",
+      "piece": [
+        96,
+        1,
+        704,
+        800
+      ],
+      "n_orbits": 132685,
+      "blocks": 236975410,
+      "triples": 947901640,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 83,
+      "m": 913,
+      "v": 1826,
+      "kind": "p!=q",
+      "piece": [
+        749,
+        1,
+        331,
+        167
+      ],
+      "n_orbits": 138700,
+      "blocks": 253266200,
+      "triples": 1013064800,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 131,
+      "m": 917,
+      "v": 1834,
+      "kind": "p!=q",
+      "piece": [
+        526,
+        1,
+        785,
+        394
+      ],
+      "n_orbits": 139919,
+      "blocks": 256611446,
+      "triples": 1026445784,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 31,
+      "q": 31,
+      "m": 961,
+      "v": 1922,
+      "kind": "p=q",
+      "piece": [
+        959,
+        1,
+        30,
+        63
+      ],
+      "n_orbits": 153680,
+      "blocks": 295372960,
+      "triples": 1181491840,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 139,
+      "m": 973,
+      "v": 1946,
+      "kind": "p!=q",
+      "piece": [
+        141,
+        1,
+        694,
+        835
+      ],
+      "n_orbits": 157545,
+      "blocks": 306582570,
+      "triples": 1226330280,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 23,
+      "q": 43,
+      "m": 989,
+      "v": 1978,
+      "kind": "p!=q",
+      "piece": [
+        346,
+        1,
+        300,
+        646
+      ],
+      "n_orbits": 162773,
+      "blocks": 321964994,
+      "triples": 1287859976,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 151,
+      "m": 1057,
+      "v": 2114,
+      "kind": "p!=q",
+      "piece": [
+        757,
+        1,
+        603,
+        303
+      ],
+      "n_orbits": 185944,
+      "blocks": 393085616,
+      "triples": 1572342464,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 23,
+      "q": 47,
+      "m": 1081,
+      "v": 2162,
+      "kind": "p!=q",
+      "piece": [
+        1036,
+        1,
+        93,
+        48
+      ],
+      "n_orbits": 194490,
+      "blocks": 420487380,
+      "triples": 1681949520,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 19,
+      "q": 59,
+      "m": 1121,
+      "v": 2242,
+      "kind": "p!=q",
+      "piece": [
+        533,
+        1,
+        58,
+        591
+      ],
+      "n_orbits": 209160,
+      "blocks": 468936720,
+      "triples": 1875746880,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 103,
+      "m": 1133,
+      "v": 2266,
+      "kind": "p!=q",
+      "piece": [
+        826,
+        1,
+        617,
+        310
+      ],
+      "n_orbits": 213665,
+      "blocks": 484164890,
+      "triples": 1936659560,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 163,
+      "m": 1141,
+      "v": 2282,
+      "kind": "p!=q",
+      "piece": [
+        491,
+        1,
+        162,
+        653
+      ],
+      "n_orbits": 216695,
+      "blocks": 494497990,
+      "triples": 1977991960,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 167,
+      "m": 1169,
+      "v": 2338,
+      "kind": "p!=q",
+      "piece": [
+        169,
+        1,
+        834,
+        1003
+      ],
+      "n_orbits": 227468,
+      "blocks": 531820184,
+      "triples": 2127280736,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 11,
+      "q": 107,
+      "m": 1177,
+      "v": 2354,
+      "kind": "p!=q",
+      "piece": [
+        430,
+        1,
+        320,
+        750
+      ],
+      "n_orbits": 230594,
+      "blocks": 542818276,
+      "triples": 2171273104,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 7,
+      "q": 179,
+      "m": 1253,
+      "v": 2506,
+      "kind": "p!=q",
+      "piece": [
+        897,
+        1,
+        715,
+        359
+      ],
+      "n_orbits": 261355,
+      "blocks": 654955630,
+      "triples": 2619822520,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    },
+    {
+      "p": 19,
+      "q": 67,
+      "m": 1273,
+      "v": 2546,
+      "kind": "p!=q",
+      "piece": [
+        1141,
+        1,
+        267,
+        135
+      ],
+      "n_orbits": 269770,
+      "blocks": 686834420,
+      "triples": 2747337680,
+      "verifier": "confere_ciclico_fast.c+STS(0)"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "description": "All 21 cyclic SQS(14p) for primes p = 1 (mod 4) <= 200 (v = 70..2758), zero failures.",
+  "count": 21,
+  "systems": [
+    {
+      "p": 5,
+      "v": 70,
+      "n_base": 196,
+      "n_pecas": 1,
+      "blocks": 13685,
+      "triples": 54740,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 13,
+      "v": 182,
+      "n_base": 1358,
+      "n_pecas": 1,
+      "blocks": 247065,
+      "triples": 988260,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 17,
+      "v": 238,
+      "n_base": 2331,
+      "n_pecas": 1,
+      "blocks": 554659,
+      "triples": 2218636,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 29,
+      "v": 406,
+      "n_base": 6818,
+      "n_pecas": 1,
+      "blocks": 2767905,
+      "triples": 11071620,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 37,
+      "v": 518,
+      "n_base": 11116,
+      "n_pecas": 1,
+      "blocks": 5757829,
+      "triples": 23031316,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 41,
+      "v": 574,
+      "n_base": 13657,
+      "n_pecas": 1,
+      "blocks": 7838831,
+      "triples": 31355324,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 53,
+      "v": 742,
+      "n_base": 22848,
+      "n_pecas": 1,
+      "blocks": 16952845,
+      "triples": 67811380,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 61,
+      "v": 854,
+      "n_base": 30282,
+      "n_pecas": 1,
+      "blocks": 25860401,
+      "triples": 103441604,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 73,
+      "v": 1022,
+      "n_base": 43393,
+      "n_pecas": 2,
+      "blocks": 44347135,
+      "triples": 177388540,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 89,
+      "v": 1246,
+      "n_base": 64533,
+      "n_pecas": 1,
+      "blocks": 80407495,
+      "triples": 321629980,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 97,
+      "v": 1358,
+      "n_base": 76671,
+      "n_pecas": 1,
+      "blocks": 104118539,
+      "triples": 416474156,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 101,
+      "v": 1414,
+      "n_base": 83132,
+      "n_pecas": 1,
+      "blocks": 117547941,
+      "triples": 470191764,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 109,
+      "v": 1526,
+      "n_base": 96838,
+      "n_pecas": 2,
+      "blocks": 147774025,
+      "triples": 591096100,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 113,
+      "v": 1582,
+      "n_base": 104083,
+      "n_pecas": 1,
+      "blocks": 164658515,
+      "triples": 658634060,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 137,
+      "v": 1918,
+      "n_base": 153041,
+      "n_pecas": 1,
+      "blocks": 293531679,
+      "triples": 1174126716,
+      "verifier": "remenda.confere"
+    },
+    {
+      "p": 149,
+      "v": 2086,
+      "n_base": 181048,
+      "n_pecas": 1,
+      "blocks": 377665085,
+      "triples": 1510660340,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 157,
+      "v": 2198,
+      "n_base": 201026,
+      "n_pecas": 1,
+      "blocks": 441854049,
+      "triples": 1767416196,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 173,
+      "v": 2422,
+      "n_base": 244118,
+      "n_pecas": 1,
+      "blocks": 591252585,
+      "triples": 2365010340,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 181,
+      "v": 2534,
+      "n_base": 267232,
+      "n_pecas": 1,
+      "blocks": 677164621,
+      "triples": 2708658484,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 193,
+      "v": 2702,
+      "n_base": 303863,
+      "n_pecas": 1,
+      "blocks": 821036475,
+      "triples": 3284145900,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 197,
+      "v": 2758,
+      "n_base": 316596,
+      "n_pecas": 2,
+      "blocks": 873170389,
+      "triples": 3492681556,
+      "verifier": "confere_ciclico_fast+STS0"
+    }
+  ]
+}

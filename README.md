@@ -79,6 +79,8 @@ With this, every order v ≡ 2 or 4 (mod 6) up to 200 has a cyclic system, excep
 
 **New, 28 December 2026: strictly cyclic sSQS\*(2pq) for primes p, q ≡ 3 (mod 4).** Every R-cyclic system of order `v ≡ 2` or `10 (mod 24)` is automatically a strictly cyclic `sSQS*(v)` (no short orbits, and all `(v − 2)/4` kite blocks `{0, v/2, a, −a}` present, as in [Feng, Chang and Ji (2008)](https://doi.org/10.1016/j.jcta.2008.03.003)). This covers all **168** such orders in `mirror_orders.csv` (including **45** divisible by primes `≡ 3 mod 4`, of which **37** have order `2pq` from `98` to `1978`), yielding new infinite product families via Feng–Chang–Ji (2008) and Liu–Feng (2026). All 17 explicit systems for `pq ≤ 500` (`v = 98` to `994`), verified independently by `check_ssqs_star.py` and `check_cyclic.py`, are in [`ssqs-star/`](ssqs-star/).
 
+**New, 29 December 2026: `sSQS*(2pq)` up to `pq ≤ 1300`, `K_p − T(−2)` up to 5 000 000, and `CSQS(14p)` up to `v = 2758`.** Explicit universal `K₄` bridge pieces reduce both `p ≠ q` and `p = q` to `K_p − T(−2)`, closing **46/46** `sSQS*(2pq)` for all `p, q ≡ 3 (mod 4)` with `pq ≤ 1300` (`41/41` distinct `p ≠ q`, `5/5` squares `m = p²`, zero failures) and certifying `K_p − T(−2)` for **87 132 / 87 133** primes `p ≡ 11 (mod 12)` in `[47, 5 000 000]` (unique exception `p = 59`, zero failures `≥ 71`). All **21/21** cyclic `SQS(14p)` for `p ≡ 1 (mod 4) ≤ 200` (`v = 70` to `2758`, up to `3.49 billion` triples) are also verified. Summaries, `results_f2_p11_5M.txt`, `quotient_f2_p11.c`, and the fast C bitset verifier `confere_ciclico_fast.c` are in [`ssqs-star/`](ssqs-star/).
+
 ## Check them
 
 ```
