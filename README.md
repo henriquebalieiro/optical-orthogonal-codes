@@ -73,7 +73,7 @@ These orders are given in full:
 
 With this, every order v ≡ 2 or 4 (mod 6) up to 200 has a cyclic system, except 8, 14 and 16, where none exists. If you know of an earlier source for any of these orders, please open an issue and it will be cited here.
 
-**New, 28 December 2026: orders 2p and 4p.** There is a cyclic system of order 2p and one of order 4p for every prime p ≡ 11 (mod 12) with 11 ≤ p ≤ 10 000 000 (166 214 primes, certified via the quotient graph and the Lifted Flower Lemma) and for every prime p ≡ 7 (mod 12) with 19 ≤ p ≤ 5 000 000 (87 182 primes; all 174 317 primes p ≡ 3 mod 4 with 11 ≤ p ≤ 5 000 000). The proof of the lemma, programs, results and independent checks are in [`cyclic-sqs-2p/`](cyclic-sqs-2p/).
+**New, 29 December 2026: orders 2p and 4p up to 10 000 000.** There is a cyclic system of order 2p and one of order 4p for **every prime p ≡ 3 (mod 4) with 11 ≤ p ≤ 10 000 000** (332 396 primes, zero failures): all 166 214 primes p ≡ 11 (mod 12) (certified via the quotient graph and the Lifted Flower Lemma) and all 166 182 primes p ≡ 7 (mod 12) (19 ≤ p ≤ 10 000 000). The proof of the lemma, programs, results and independent checks are in [`cyclic-sqs-2p/`](cyclic-sqs-2p/).
 
 **New, 28 December 2026: order 686.** A cyclic Steiner quadruple system of order 686 = 2 · 7³ (19 523 base blocks, 13 392 435 blocks, 53 569 740 triples, verified by `check_cyclic.py`) is in [`systems/sqs_686.txt`](systems/sqs_686.txt).
 
