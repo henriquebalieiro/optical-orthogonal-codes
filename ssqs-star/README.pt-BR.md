@@ -52,7 +52,7 @@ python ../check_cyclic.py systems/*.txt
 
 O `check_ssqs_star.py` confere a cobertura exata dos trios que passam por `0`, o tamanho completo `v` de toda órbita (zero órbitas curtas), a presença de todos os `(v − 2)/4` blocos-pipa `{0, v/2, a, −a}`, a cobertura direta de todos os trios isósceles e diametrais pelas pipas e a propriedade R-cíclica. O `check_cyclic.py` confere todos os trios em `Z_v` por força bruta.
 
-## Extensão até `pq ≤ 1300`, `m = p²` e `K_p − T(−2)` até 12 500 000 (29 de dezembro de 2026)
+## Extensão até `pq ≤ 1600`, `m = p² ≤ 1849` e `K_p − T(−2)` até 10 000 000 (todo `p ≡ 3 mod 4`) e 12 500 000 (`p ≡ 11 mod 12`) (30 de dezembro de 2026)
 
 Duas peças `K₄` universais explícitas reduzem **tanto** `p ≠ q` **quanto** `p = q` ao mesmo grafo quociente `K_p − T(−2)` (removendo o único vértice `T(−2)` de grau 2 em `K_p`):
 
@@ -61,9 +61,9 @@ Duas peças `K₄` universais explícitas reduzem **tanto** `p ≠ q` **quanto**
 
 Dados adicionais verificados nesta pasta:
 
-- **`summary_f2_pq_1300.json`:** resumo de todos os **46/46** `sSQS*(2pq)` estritamente cíclicos para `p, q ≡ 3 (mod 4)` com `pq ≤ 1300` (`41/41` distintos `p ≠ q` e `5/5` quadrados `m ∈ {49, 121, 361, 529, 961}`, `v = 98` até `2546`, zero falhas), conferidos de forma independente pelo `STS(0)` derivado e pelo verificador rápido em C com bitset [`confere_ciclico_fast.c`](confere_ciclico_fast.c) (até `2 747 337 680` trios em `v = 2546`).
+- **`summary_f2_pq_1600.json` e `summary_f2_pq_1300.json`:** resumo de todos os **62/62** `sSQS*(2pq)` estritamente cíclicos para `p, q ≡ 3 (mod 4)` com `pq ≤ 1600` (`56/56` distintos `p ≠ q`) mais `6/6` quadrados `m = p² ≤ 1849` (`m ∈ {49, 121, 361, 529, 961, 1849}`, `v = 98` até `3698`, zero falhas), conferidos de forma independente pelo `STS(0)` derivado e pelo verificador rápido em C com bitset [`confere_ciclico_fast.c`](confere_ciclico_fast.c) (até `2 105 411 924` blocos e `8 421 647 696` trios em `v = 3698`).
 - **`results_f2_p11_5M.txt`, `results_f2_p11_5M_10M.txt`, `results_f2_p11_10M_12M5.txt` e `quotient_f2_p11.c`:** varredura quociente contínua de `K_p − T(−2)` para todos os **204 641** primos `p ≡ 11 (mod 12)` em `[47, 12 500 000]` (`204 640` certificados `T2`, única exceção `p = 59`, **zero falhas para `71 ≤ p ≤ 12 499 919`**): `87 133` em `[47, 5M]`, `79 079` em `(5M, 10M]` e `38 429` em `(10M, 12,5M]`.
-- **`results_f2_p7_5M.txt` e `quotient_f2_p7.c`:** varredura quociente de `K_p − T(−2)` para todos os **87 180** primos `p ≡ 7 (mod 12)` em `[43, 5 000 000]` (`87 174` certificados `T2`, 6 exceções pequenas `< 163`: `43, 67, 79, 127, 139, 151`, **zero falhas para `163 ≤ p ≤ 4 999 999`**). Juntas, as duas classes cobrem **291 821 primos `p ≡ 3 (mod 4)`** (`291 814` certificados `T2`, todos os `174 313` primos até `5 000 000` e todos os `204 641` primos `p ≡ 11 mod 12` até `12 500 000`, zero falhas `≥ 163`).
+- **`results_f2_p7_5M.txt`, `results_f2_p7_5M_10M.txt` e `quotient_f2_p7.c`:** varredura quociente contínua de `K_p − T(−2)` para todos os **166 180** primos `p ≡ 7 (mod 12)` em `[43, 10 000 000]` (`166 174` certificados `T2`, 6 exceções pequenas `< 163`: `43, 67, 79, 127, 139, 151`, **zero falhas para `163 ≤ p ≤ 9 999 991`**): `87 180` em `[43, 5M]` e `79 000` em `(5M, 10M]`. Juntas, as duas classes cobrem **370 821 primos `p ≡ 3 (mod 4)`** (`370 814` certificados `T2`, todos os `332 392` primos em `[43, 10 000 000]` e todos os `204 641` primos `p ≡ 11 mod 12` até `12 500 000`, zero falhas `≥ 163`).
 - **`summary_f3_14p_200.json`:** resumo de todos os **21/21** `CSQS(14p)` para primos `p ≡ 1 (mod 4) ≤ 200` (`v = 70` até `2758`, zero falhas, até `873 170 389` blocos e `3 492 681 556` trios), conferidos por `confere_ciclico_fast.c` e `STS(0)` derivado.
 
 ## Autoria
