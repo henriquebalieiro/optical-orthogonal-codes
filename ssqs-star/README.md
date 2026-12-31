@@ -52,7 +52,7 @@ python ../check_cyclic.py systems/*.txt
 
 `check_ssqs_star.py` verifies exact triple coverage through `0`, full orbit length `v` for every base block (zero short orbits), presence of all `(v − 2)/4` kite blocks `{0, v/2, a, −a}`, direct coverage of all isosceles and diametral triples by kites, and R-cyclicity. `check_cyclic.py` checks every triple in `Z_v` by brute force.
 
-## Extension to `pq ≤ 1600`, `m = p² ≤ 1849`, and `K_p − T(−2)` up to 10 000 000 (all `p ≡ 3 mod 4`) and 12 500 000 (`p ≡ 11 mod 12`) (30 December 2026)
+## Extension to `pq ≤ 1600`, `m = p² ≤ 1849`, and `K_p − T(−2)` up to 10 000 000 (all `p ≡ 3 mod 4`) and 15 000 000 (`p ≡ 11 mod 12`) (31 December 2026)
 
 Two explicit universal `K₄` bridge pieces reduce **both** `p ≠ q` and `p = q` to the same quotient graph `K_p − T(−2)` (removing the single degree-2 vertex `T(−2)` of `K_p`):
 
@@ -62,8 +62,8 @@ Two explicit universal `K₄` bridge pieces reduce **both** `p ≠ q` and `p = q
 Additional verified datasets in this folder:
 
 - **`summary_f2_pq_1600.json` & `summary_f2_pq_1300.json`:** summary of all **62/62** strictly cyclic `sSQS*(2pq)` for `p, q ≡ 3 (mod 4)` with `pq ≤ 1600` (`56/56` distinct `p ≠ q`) plus `6/6` squares `m = p² ≤ 1849` (`m ∈ {49, 121, 361, 529, 961, 1849}`, `v = 98` to `3698`, zero failures), independently checked by derived `STS(0)` verification and the fast C bitset verifier [`confere_ciclico_fast.c`](confere_ciclico_fast.c) (up to `2 105 411 924` blocks and `8 421 647 696` triples for `v = 3698`).
-- **`results_f2_p11_5M.txt`, `results_f2_p11_5M_10M.txt`, `results_f2_p11_10M_12M5.txt` & `quotient_f2_p11.c`:** continuous quotient sweep of `K_p − T(−2)` for all **204 641** primes `p ≡ 11 (mod 12)` in `[47, 12 500 000]` (`204 640` certified `T2`, unique exception `p = 59`, **zero failures for `71 ≤ p ≤ 12 499 919`**): `87 133` in `[47, 5M]`, `79 079` in `(5M, 10M]`, and `38 429` in `(10M, 12.5M]`.
-- **`results_f2_p7_5M.txt`, `results_f2_p7_5M_10M.txt` & `quotient_f2_p7.c`:** continuous quotient sweep of `K_p − T(−2)` for all **166 180** primes `p ≡ 7 (mod 12)` in `[43, 10 000 000]` (`166 174` certified `T2`, 6 small exceptions `< 163`: `43, 67, 79, 127, 139, 151`, **zero failures for `163 ≤ p ≤ 9 999 991`**): `87 180` in `[43, 5M]` and `79 000` in `(5M, 10M]`. Together, **370 821 primes `p ≡ 3 (mod 4)`** are covered (`370 814` certified `T2`, all `332 392` primes in `[43, 10 000 000]` and all `204 641` primes `p ≡ 11 mod 12` up to `12 500 000`, zero failures `≥ 163`).
+- **`results_f2_p11_5M.txt`, `results_f2_p11_5M_10M.txt`, `results_f2_p11_10M_12M5.txt`, `results_f2_p11_12M5_15M.txt` & `quotient_f2_p11.c`:** continuous quotient sweep of `K_p − T(−2)` for all **242 738** primes `p ≡ 11 (mod 12)` in `[47, 15 000 000]` (`242 737` certified `T2`, unique exception `p = 59`, **zero failures for `71 ≤ p ≤ 14 999 903`**): `87 133` in `[47, 5M]`, `79 079` in `(5M, 10M]`, `38 429` in `(10M, 12.5M]`, and `38 097` in `(12.5M, 15M]`.
+- **`results_f2_p7_5M.txt`, `results_f2_p7_5M_10M.txt` & `quotient_f2_p7.c`:** continuous quotient sweep of `K_p − T(−2)` for all **166 180** primes `p ≡ 7 (mod 12)` in `[43, 10 000 000]` (`166 174` certified `T2`, 6 small exceptions `< 163`: `43, 67, 79, 127, 139, 151`, **zero failures for `163 ≤ p ≤ 9 999 991`**): `87 180` in `[43, 5M]` and `79 000` in `(5M, 10M]`. Together, **408 918 primes `p ≡ 3 (mod 4)`** are covered (`408 911` certified `T2`, all `332 392` primes in `[43, 10 000 000]` and all `242 738` primes `p ≡ 11 mod 12` up to `15 000 000`, zero failures `≥ 163`).
 - **`summary_f3_14p_200.json`:** summary of all **21/21** cyclic `SQS(14p)` for primes `p ≡ 1 (mod 4) ≤ 200` (`v = 70` to `2758`, zero failures, up to `873 170 389` blocks and `3 492 681 556` triples), checked by `confere_ciclico_fast.c` and derived `STS(0)`.
 
 ## Authorship
