@@ -1,0 +1,167 @@
+{
+  "description": "Cyclic SQS(14p) for all primes p == 1 (mod 4) <= 300 (v = 70 to 4102, zero failures)",
+  "date": "2026-12-31",
+  "count": 29,
+  "fail_count": 0,
+  "max_p": 293,
+  "max_v": 4102,
+  "max_blocks": 2873809925,
+  "max_triples": 11495239700,
+  "verifier": "confere_ciclico_fast.c (exact colex bitset) + derived STS(0)",
+  "prev_summary": "summary_f3_14p_200.json",
+  "prev_count": 21,
+  "lote2_systems": [
+    {
+      "p": 229,
+      "v": 3206,
+      "n_base": 427868,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          937,
+          479,
+          1565
+        ]
+      ],
+      "tries": 1,
+      "secs": 22401.63,
+      "blocks": 1371743205,
+      "triples": 5486972820,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 233,
+      "v": 3262,
+      "n_base": 442953,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          933,
+          467,
+          1565
+        ]
+      ],
+      "tries": 1,
+      "secs": 25685.3,
+      "blocks": 1444911055,
+      "triples": 5779644220,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 241,
+      "v": 3374,
+      "n_base": 473907,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          925,
+          443,
+          1644
+        ]
+      ],
+      "tries": 1,
+      "secs": 25406.01,
+      "blocks": 1598960531,
+      "triples": 6395842124,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 257,
+      "v": 3598,
+      "n_base": 538951,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          909,
+          395,
+          1736
+        ]
+      ],
+      "tries": 1,
+      "secs": 37811.84,
+      "blocks": 1939143899,
+      "triples": 7756575596,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 269,
+      "v": 3766,
+      "n_base": 590478,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          897,
+          359,
+          1736
+        ]
+      ],
+      "tries": 1,
+      "secs": 48007.08,
+      "blocks": 2223738265,
+      "triples": 8894953060,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 277,
+      "v": 3878,
+      "n_base": 626136,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          889,
+          335,
+          1736
+        ]
+      ],
+      "tries": 1,
+      "secs": 54474.21,
+      "blocks": 2428153469,
+      "triples": 9712613876,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 281,
+      "v": 3934,
+      "n_base": 644357,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          1166,
+          885,
+          323,
+          1736
+        ]
+      ],
+      "tries": 1,
+      "secs": 54830.3,
+      "blocks": 2534898471,
+      "triples": 10139593884,
+      "verifier": "confere_ciclico_fast+STS0"
+    },
+    {
+      "p": 293,
+      "v": 4102,
+      "n_base": 700588,
+      "n_pecas": 1,
+      "pecas": [
+        [
+          259,
+          -34,
+          -620,
+          1045
+        ]
+      ],
+      "tries": 1,
+      "secs": 59477.69,
+      "blocks": 2873809925,
+      "triples": 11495239700,
+      "verifier": "confere_ciclico_fast+STS0"
+    }
+  ]
+}
